@@ -1,0 +1,7400 @@
+[
+  {
+    "id": "12404",
+    "name": "Power",
+    "type": "Token",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "0",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 0,
+    "control": 0,
+    "block": 0,
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/000-preview.jpg?20240802",
+    "traits": [
+      "Enhance Sacrifice: Your attack gets +2 damage."
+    ],
+    "abilities": [
+      {
+        "id": "Power-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Sacrifice: Your attack gets +2 damage."
+      }
+    ],
+    "symbols": []
+  },
+  {
+    "id": "12405",
+    "name": "Anguirus, Fierce Dragon",
+    "type": "Character",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "1",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 0,
+    "control": 0,
+    "block": 0,
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/001-preview.jpg?20240802",
+    "traits": [
+      "Giant",
+      "Monster"
+    ],
+    "abilities": [
+      {
+        "id": "Anguirus, Fierce Dragon-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "Your attacks with printed difficulty 5 or greater get +1 speed and +2 damage."
+      },
+      {
+        "id": "Anguirus, Fierce Dragon-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After an attack deals damage, add 1 Power token to your stage."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "earth",
+      "fire"
+    ],
+    "handsize": 6,
+    "health": 33
+  },
+  {
+    "id": "12406",
+    "name": "Battra, Beast of Destruction",
+    "type": "Character",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "2",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 0,
+    "control": 0,
+    "block": 0,
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/002-preview.jpg?20240802",
+    "traits": [
+      "Giant",
+      "Monster"
+    ],
+    "abilities": [
+      {
+        "id": "Battra, Beast of Destruction-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Commit: Your attack gets +2 speed and +2 damage."
+      },
+      {
+        "id": "Battra, Beast of Destruction-effect-2",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Commit: This attack gets -2 speed and your rival commits 1 foundation."
+      },
+      {
+        "id": "Battra, Beast of Destruction-effect-3",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response [Tenacious] Commit 1 foundation: After an attack deals damage, ready this card and seal 1 rival foundation."
+      }
+    ],
+    "symbols": [
+      "air",
+      "order",
+      "void"
+    ],
+    "handsize": 7,
+    "health": 22
+  },
+  {
+    "id": "12407",
+    "name": "Biollante, Giant Plant Monster",
+    "type": "Character",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "3",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 0,
+    "control": 0,
+    "block": 0,
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/003-preview.jpg?20240802",
+    "traits": [
+      "Giant",
+      "Monster"
+    ],
+    "abilities": [
+      {
+        "id": "Biollante, Giant Plant Monster-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance [Once per turn]: Add 1 card from your hand to your card pool face down. Add 1 card from your discard pile to your hand. You may spend 1 momentum. If you do, add 1 card from your discard pile to your hand."
+      },
+      {
+        "id": "Biollante, Giant Plant Monster-effect-2",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance: This attack gets +1 or -1 damage for each face down card in all players' card pools."
+      }
+    ],
+    "symbols": [
+      "earth",
+      "life",
+      "water"
+    ],
+    "handsize": 5,
+    "health": 36
+  },
+  {
+    "id": "12408",
+    "name": "Burning Godzilla",
+    "type": "Character",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "4",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 0,
+    "control": 0,
+    "block": 0,
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/004-preview.jpg?20240802",
+    "traits": [
+      "Giant",
+      "Monster"
+    ],
+    "abilities": [
+      {
+        "id": "Burning Godzilla-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance [Your attack] Mill 4: Your attack with printed difficulty 5 or greater gets +1 damage for every 5 cards in your discard pile."
+      },
+      {
+        "id": "Burning Godzilla-effect-2",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance [Once per game]: Remove up to 2 cards from each player's card pool. Only playable if you have 15 or less health."
+      }
+    ],
+    "symbols": [
+      "earth",
+      "fire",
+      "void"
+    ],
+    "handsize": 6,
+    "health": 32
+  },
+  {
+    "id": "12409",
+    "name": "Destoroyah, Perfect Lifeform",
+    "type": "Character",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "5",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 0,
+    "control": 0,
+    "block": 0,
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/005-preview.jpg?20240802",
+    "traits": [
+      "Giant",
+      "Monster"
+    ],
+    "abilities": [
+      {
+        "id": "Destoroyah, Perfect Lifeform-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "At the beginning of your Combat Phase, add 2 Destoroyah counters to this card."
+      },
+      {
+        "id": "Destoroyah, Perfect Lifeform-effect-2",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Remove 1 Destoroyah counter: This attack gets +2 or -3 speed."
+      },
+      {
+        "id": "Destoroyah, Perfect Lifeform-effect-3",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Remove 6 Destoroyah counters: Destroy 2 rival non-character cards."
+      }
+    ],
+    "symbols": [
+      "death",
+      "life",
+      "water"
+    ],
+    "handsize": 6,
+    "health": 33
+  },
+  {
+    "id": "12410",
+    "name": "Gigan, Space Monster",
+    "type": "Character",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "6",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 0,
+    "control": 0,
+    "block": 0,
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/006-preview.jpg?20240802",
+    "traits": [
+      "Giant",
+      "Monster"
+    ],
+    "abilities": [
+      {
+        "id": "Gigan, Space Monster-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Remove the top card of your deck: Your attack gets +2 damage. If the removed card was an attack, your attack gets +2 speed."
+      },
+      {
+        "id": "Gigan, Space Monster-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After an attack deals damage, draw 1 card. If your rival's health is 15 or greater, discard 1 card."
+      }
+    ],
+    "symbols": [
+      "air",
+      "all",
+      "evil"
+    ],
+    "handsize": 6,
+    "health": 31
+  },
+  {
+    "id": "12411",
+    "name": "Godzilla, Shin Godzilla",
+    "type": "Character",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "7",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 0,
+    "control": 0,
+    "block": 0,
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/007-preview.jpg?20240802",
+    "traits": [
+      "Giant",
+      "Monster"
+    ],
+    "abilities": [
+      {
+        "id": "Godzilla, Shin Godzilla-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response [Tenacious]: After 1 or more rival foundations are destroyed by your effect, gain 1 health and add 1 Power token to your stage."
+      },
+      {
+        "id": "Godzilla, Shin Godzilla-effect-2",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance: This attack gets +2 damage. If it deals damage, you may commit this card. If you do, your rival sacrifices 1 foundation."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "death",
+      "life"
+    ],
+    "handsize": 7,
+    "health": 23
+  },
+  {
+    "id": "12412",
+    "name": "Godzilla, Titan of Terror",
+    "type": "Character",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "8",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 0,
+    "control": 0,
+    "block": 0,
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/008-preview.jpg?20240802",
+    "traits": [
+      "Giant",
+      "Monster"
+    ],
+    "abilities": [
+      {
+        "id": "Godzilla, Titan of Terror-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After you play a card with printed difficulty 5 or greater, add 1 Power token to your stage. If this is the second time or greater you have played this ability this turn, commit this card."
+      },
+      {
+        "id": "Godzilla, Titan of Terror-effect-2",
+        "type": "Form",
+        "cost": 0,
+        "effect": "Form [Once per turn]: Play 1 card with printed difficulty 5 from your discard pile as your next form (no check necessary)."
+      }
+    ],
+    "symbols": [
+      "earth",
+      "fire",
+      "water"
+    ],
+    "handsize": 6,
+    "health": 28
+  },
+  {
+    "id": "12413",
+    "name": "Hedorah, Smog Monster",
+    "type": "Character",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "9",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 0,
+    "control": 0,
+    "block": 0,
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/009-preview.jpg?20240802",
+    "traits": [
+      "Giant",
+      "Monster"
+    ],
+    "abilities": [
+      {
+        "id": "Hedorah, Smog Monster-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response Mill 1: After your attack deals damage, your rival loses X health. X equals the block modifier of the card milled this way."
+      },
+      {
+        "id": "Hedorah, Smog Monster-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response Commit: After you take damage from an unblocked attack, your rival adds the top card of their deck to their card pool face down."
+      }
+    ],
+    "symbols": [
+      "death",
+      "earth",
+      "water"
+    ],
+    "handsize": 6,
+    "health": 33
+  },
+  {
+    "id": "12414",
+    "name": "Jet Jaguar, Warrior of Justice",
+    "type": "Character",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "10",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 0,
+    "control": 0,
+    "block": 0,
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/010-preview.jpg?20240802",
+    "traits": [
+      "Giant"
+    ],
+    "abilities": [
+      {
+        "id": "Jet Jaguar, Warrior of Justice-effect-1",
+        "type": "Form",
+        "cost": 0,
+        "effect": "Form [Once per turn]: Each player chooses 1 foundation in their rival's discard pile, then that rival builds the chosen card."
+      },
+      {
+        "id": "Jet Jaguar, Warrior of Justice-effect-2",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance: This attack gets +1 damage. Your next check this turn gets +1. If this is the third time you have played this ability this turn, commit this card."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "good",
+      "void"
+    ],
+    "handsize": 6,
+    "health": 32
+  },
+  {
+    "id": "12415",
+    "name": "King Ghidorah, Three-Headed Monster",
+    "type": "Character",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "11",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 0,
+    "control": 0,
+    "block": 0,
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/011-preview.jpg?20240802",
+    "traits": [
+      "Giant",
+      "Monster"
+    ],
+    "abilities": [
+      {
+        "id": "King Ghidorah, Three-Headed Monster-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "At the start of the game, add 3 King Ghidorah counters to this card."
+      },
+      {
+        "id": "King Ghidorah, Three-Headed Monster-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response Remove 1 King Ghidorah counter: Before the damage step of your rival's attack, reduce its damage to 3."
+      },
+      {
+        "id": "King Ghidorah, Three-Headed Monster-effect-3",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Remove 1 card from your hand: Draw 1 card. Your attack gets +2 speed or +3 damage."
+      }
+    ],
+    "symbols": [
+      "all",
+      "death",
+      "evil"
+    ],
+    "handsize": 5,
+    "health": 33
+  },
+  {
+    "id": "12416",
+    "name": "Mechagodzilla, Modified Type-3 Kiryu",
+    "type": "Character",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "12",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 0,
+    "control": 0,
+    "block": 0,
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/012-preview.jpg?20240802",
+    "traits": [
+      "Giant"
+    ],
+    "abilities": [
+      {
+        "id": "Mechagodzilla, Modified Type-3 Kiryu-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "You may look at and play cards in your removed pile with Kiryu counters on them as though they were in your hand."
+      },
+      {
+        "id": "Mechagodzilla, Modified Type-3 Kiryu-effect-2",
+        "type": "Static",
+        "cost": 0,
+        "effect": "At the start of your Combat Phase, remove the top card of your deck face down with a Kiryu counter on it."
+      },
+      {
+        "id": "Mechagodzilla, Modified Type-3 Kiryu-effect-3",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance: This attack gets +2 damage. If it is completely blocked, commit 1 rival foundation."
+      }
+    ],
+    "symbols": [
+      "all",
+      "good",
+      "order"
+    ],
+    "handsize": 5,
+    "health": 32
+  },
+  {
+    "id": "12417",
+    "name": "Mothra, Divine Moth",
+    "type": "Character",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "13",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 0,
+    "control": 0,
+    "block": 0,
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/013-preview.jpg?20240802",
+    "traits": [
+      "Giant",
+      "Monster"
+    ],
+    "abilities": [
+      {
+        "id": "Mothra, Divine Moth-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response [Tenacious]: After an attack is blocked, the next attack this turn gets +3 or -2 speed."
+      },
+      {
+        "id": "Mothra, Divine Moth-effect-2",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance [Rival's turn] Commit: This attack is considered completely blocked during the Block Step."
+      }
+    ],
+    "symbols": [
+      "air",
+      "good",
+      "order"
+    ],
+    "handsize": 7,
+    "health": 20
+  },
+  {
+    "id": "12418",
+    "name": "Rodan, Fire Rodan",
+    "type": "Character",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "14",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 0,
+    "control": 0,
+    "block": 0,
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/014-preview.jpg?20240802",
+    "traits": [
+      "Giant",
+      "Monster"
+    ],
+    "abilities": [
+      {
+        "id": "Rodan, Fire Rodan-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance: This attack gets +3 or -2 damage. Only playable if this attack's speed is greater than its printed speed."
+      },
+      {
+        "id": "Rodan, Fire Rodan-effect-2",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Spend 1 momentum: Seal 1 non-character card in your rival's card pool or stage."
+      }
+    ],
+    "symbols": [
+      "air",
+      "fire",
+      "void"
+    ],
+    "handsize": 6,
+    "health": 32
+  },
+  {
+    "id": "12419",
+    "name": "Sky Dominance",
+    "type": "Action",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "16",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 3,
+    "control": 5,
+    "block": 1,
+    "blockZone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/016-preview.jpg?20240802",
+    "traits": [
+      "While this card is in your card pool, your  attacks get +1 speed and +1 damage."
+    ],
+    "abilities": [
+      {
+        "id": "Sky Dominance-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "While this card is in your card pool, your  attacks get +1 speed and +1 damage."
+      },
+      {
+        "id": "Sky Dominance-effect-2",
+        "type": "Form",
+        "cost": 0,
+        "effect": "Form: Draw 1 card. If your next  attack this turn deals damage, you may clear it from your card pool after it resolves."
+      }
+    ],
+    "symbols": [
+      "at_air"
+    ]
+  },
+  {
+    "id": "12420",
+    "name": "Antenna Beams",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "17",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 2,
+    "blockZone": "low",
+    "speed": 4,
+    "damage": 4,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/017-preview.jpg?20240802",
+    "traits": [
+      "Ranged"
+    ],
+    "abilities": [
+      {
+        "id": "Antenna Beams-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If you have a Power token in your stage, this attack gets +2 speed."
+      }
+    ],
+    "symbols": [
+      "at_air"
+    ]
+  },
+  {
+    "id": "12421",
+    "name": "Gathered Energy",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "22",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 2,
+    "blockZone": "high",
+    "speed": 4,
+    "damage": 6,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/022-preview.jpg?20240802",
+    "traits": [
+      "Blitz: If you have a Power token in your stage, draw 1 card."
+    ],
+    "abilities": [
+      {
+        "id": "Gathered Energy-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If you have a Power token in your stage, draw 1 card."
+      }
+    ],
+    "symbols": [
+      "at_all"
+    ]
+  },
+  {
+    "id": "12422",
+    "name": "Built for Battle",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "25",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 2,
+    "blockZone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/025-preview.jpg?20240802",
+    "traits": [
+      "Enhance Flip: Choose 1 keyword ability on this attack. Its keyword rating gets +1."
+    ],
+    "abilities": [
+      {
+        "id": "Built for Battle-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip: Choose 1 keyword ability on this attack. Its keyword rating gets +1."
+      }
+    ],
+    "symbols": [
+      "at_all"
+    ]
+  },
+  {
+    "id": "12423",
+    "name": "Terrorizing Force",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "26",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 3,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/026-preview.jpg?20240802",
+    "traits": [
+      "Enhance Sacrifice, sacrifice 2 Power tokens: Draw 2 cards. Add 1 card from your hand to the top of your deck."
+    ],
+    "abilities": [
+      {
+        "id": "Terrorizing Force-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Sacrifice, sacrifice 2 Power tokens: Draw 2 cards. Add 1 card from your hand to the top of your deck."
+      },
+      {
+        "id": "Terrorizing Force-effect-2",
+        "type": "Deadlock",
+        "cost": 0,
+        "effect": "Deadlock Enhance [Your turn]: Add 1 Power token to your stage."
+      }
+    ],
+    "symbols": [
+      "at_all"
+    ]
+  },
+  {
+    "id": "12424",
+    "name": "Jet Front Kick",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "28",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 2,
+    "blockZone": "high",
+    "speed": 4,
+    "damage": 4,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/028-preview.jpg?20240802",
+    "traits": [
+      "Kick",
+      "Tech"
+    ],
+    "abilities": [
+      {
+        "id": "Jet Front Kick-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After this attack deals damage, your next check gets +1."
+      }
+    ],
+    "symbols": [
+      "at_chaos"
+    ]
+  },
+  {
+    "id": "12425",
+    "name": "Monster of the Deep",
+    "type": "Action",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "33",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 5,
+    "block": 1,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/033-preview.jpg?20240802",
+    "traits": [
+      "First Form Remove: Your rival sacrifices 1 foundation."
+    ],
+    "abilities": [
+      {
+        "id": "Monster of the Deep-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "First Form Remove: Your rival sacrifices 1 foundation."
+      },
+      {
+        "id": "Monster of the Deep-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After you play this card, gain 2 health or add 1 Destoroyah counter to your character."
+      }
+    ],
+    "symbols": [
+      "at_death"
+    ]
+  },
+  {
+    "id": "12426",
+    "name": "Destructive Tendencies",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "38",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 2,
+    "blockZone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/038-preview.jpg?20240802",
+    "traits": [
+      "Enhance Flip: If your rival has cycled this game, destroy 1 rival foundation."
+    ],
+    "abilities": [
+      {
+        "id": "Destructive Tendencies-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip: If your rival has cycled this game, destroy 1 rival foundation."
+      }
+    ],
+    "symbols": [
+      "at_death"
+    ]
+  },
+  {
+    "id": "12427",
+    "name": "Tail Trip",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "41",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 6,
+    "control": 3,
+    "block": 2,
+    "blockZone": "low",
+    "speed": 5,
+    "damage": 8,
+    "zone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/041-preview.jpg?20240802",
+    "traits": [
+      "Deadlock Stun: 3",
+      "Throw"
+    ],
+    "abilities": [],
+    "symbols": [
+      "at_earth"
+    ]
+  },
+  {
+    "id": "12428",
+    "name": "Hedrium Endurance",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "43",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 3,
+    "control": 5,
+    "block": 4,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/043-preview.jpg?20240802",
+    "traits": [
+      "Deflect: 2"
+    ],
+    "abilities": [
+      {
+        "id": "Hedrium Endurance-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Sacrifice: Add 1 Deflect card from your discard pile to your hand."
+      }
+    ],
+    "symbols": [
+      "at_earth"
+    ]
+  },
+  {
+    "id": "12429",
+    "name": "Natural Cover",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "44",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 2,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/044-preview.jpg?20240802",
+    "traits": [
+      "Enhance Sacrifice, sacrifice 2 Power tokens: Reduce this attack's damage to 1."
+    ],
+    "abilities": [
+      {
+        "id": "Natural Cover-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Sacrifice, sacrifice 2 Power tokens: Reduce this attack's damage to 1."
+      },
+      {
+        "id": "Natural Cover-effect-2",
+        "type": "Deadlock",
+        "cost": 0,
+        "effect": "Deadlock Enhance [Your turn]: Add 1 Power token to your stage."
+      }
+    ],
+    "symbols": [
+      "at_earth"
+    ]
+  },
+  {
+    "id": "12430",
+    "name": "Hammer-Hand Pierce",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "47",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 3,
+    "control": 3,
+    "block": 2,
+    "blockZone": "low",
+    "speed": 3,
+    "damage": 3,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/047-preview.jpg?20240802",
+    "traits": [
+      "Frenzy",
+      "Fury",
+      "Punch",
+      "Weapon"
+    ],
+    "abilities": [],
+    "symbols": [
+      "at_evil"
+    ]
+  },
+  {
+    "id": "12431",
+    "name": "Intimidating Size",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "49",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 2,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/049-preview.jpg?20240802",
+    "traits": [
+      "Enhance Flip: If your rival has cycled this game, their next check gets -3."
+    ],
+    "abilities": [
+      {
+        "id": "Intimidating Size-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip: If your rival has cycled this game, their next check gets -3."
+      }
+    ],
+    "symbols": [
+      "at_evil"
+    ]
+  },
+  {
+    "id": "12432",
+    "name": "Unbelievable Power",
+    "type": "Action",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "53",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 5,
+    "block": 1,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/053-preview.jpg?20240802",
+    "traits": [
+      "First Form Remove: Add 1 Power token to your stage and draw 1 card."
+    ],
+    "abilities": [
+      {
+        "id": "Unbelievable Power-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "First Form Remove: Add 1 Power token to your stage and draw 1 card."
+      }
+    ],
+    "symbols": [
+      "at_fire"
+    ]
+  },
+  {
+    "id": "12433",
+    "name": "Rapid Talon Slash",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "55",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 1,
+    "blockZone": "mid",
+    "speed": 4,
+    "damage": 4,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/055-preview.jpg?20240802",
+    "traits": [
+      "Blitz: If you have a Power token in your stage, this attack gets +3 damage."
+    ],
+    "abilities": [
+      {
+        "id": "Rapid Talon Slash-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If you have a Power token in your stage, this attack gets +3 damage."
+      }
+    ],
+    "symbols": [
+      "at_fire"
+    ]
+  },
+  {
+    "id": "12434",
+    "name": "Roar of the Kaiju",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "56",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 2,
+    "blockZone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/056-preview.jpg?20240802",
+    "traits": [
+      "Enhance Sacrifice, sacrifice 2 Power tokens: This attack gets +3 speed and +6 damage."
+    ],
+    "abilities": [
+      {
+        "id": "Roar of the Kaiju-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Sacrifice, sacrifice 2 Power tokens: This attack gets +3 speed and +6 damage."
+      },
+      {
+        "id": "Roar of the Kaiju-effect-2",
+        "type": "Deadlock",
+        "cost": 0,
+        "effect": "Deadlock Enhance [Your turn]: Add 1 Power token to your stage."
+      }
+    ],
+    "symbols": [
+      "at_fire"
+    ]
+  },
+  {
+    "id": "12435",
+    "name": "Protector of Life",
+    "type": "Action",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "58",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 2,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/058-preview.jpg?20240802",
+    "traits": [
+      "Breaker: 1"
+    ],
+    "abilities": [
+      {
+        "id": "Protector of Life-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After you block with this card, this attack deals no damage. Add 1 Power token to your stage."
+      }
+    ],
+    "symbols": [
+      "at_good"
+    ]
+  },
+  {
+    "id": "12436",
+    "name": "Jet Somersault Kick",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "59",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 6,
+    "control": 3,
+    "block": 1,
+    "blockZone": "mid",
+    "speed": 5,
+    "damage": 6,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/059-preview.jpg?20240802",
+    "traits": [
+      "Kick"
+    ],
+    "abilities": [
+      {
+        "id": "Jet Somersault Kick-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If you have a Power token in your stage, build 1 non-Unique foundation from your discard pile committed."
+      }
+    ],
+    "symbols": [
+      "at_good"
+    ]
+  },
+  {
+    "id": "12437",
+    "name": "Wrath of Godzilla",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "68",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 3,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/068-preview.jpg?20240802",
+    "traits": [
+      "Enhance [Tenacious, Once per turn] Sacrifice 1 Power token: Ready this foundation."
+    ],
+    "abilities": [
+      {
+        "id": "Wrath of Godzilla-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance [Tenacious, Once per turn] Sacrifice 1 Power token: Ready this foundation."
+      },
+      {
+        "id": "Wrath of Godzilla-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response Commit: After 1 or more rival foundations is destroyed due to your effect, gain 2 health."
+      }
+    ],
+    "symbols": [
+      "at_life"
+    ]
+  },
+  {
+    "id": "12438",
+    "name": "Mouth Cannon",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "70",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 1,
+    "blockZone": "mid",
+    "speed": 4,
+    "damage": 5,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/070-preview.jpg?20240802",
+    "traits": [
+      "Ranged",
+      "Tech"
+    ],
+    "abilities": [
+      {
+        "id": "Mouth Cannon-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If you have a Power token in your stage, commit 1 rival foundation."
+      }
+    ],
+    "symbols": [
+      "at_order"
+    ]
+  },
+  {
+    "id": "12439",
+    "name": "Colossal Staredown",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "76",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 3,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/076-preview.jpg?20240802",
+    "traits": [
+      "Enhance Sacrifice, sacrifice 3 Power tokens: Your rival reveals their hand. Choose 1 card revealed this way and discard it."
+    ],
+    "abilities": [
+      {
+        "id": "Colossal Staredown-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Sacrifice, sacrifice 3 Power tokens: Your rival reveals their hand. Choose 1 card revealed this way and discard it."
+      },
+      {
+        "id": "Colossal Staredown-effect-2",
+        "type": "Deadlock",
+        "cost": 0,
+        "effect": "Deadlock Enhance [Your turn]: Add 1 Power token to your stage."
+      }
+    ],
+    "symbols": [
+      "at_void"
+    ]
+  },
+  {
+    "id": "12440",
+    "name": "Ruthless Guardian",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "78",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 2,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/078-preview.jpg?20240802",
+    "traits": [
+      "Enhance Flip: Each player seals 1 rival non-character card."
+    ],
+    "abilities": [
+      {
+        "id": "Ruthless Guardian-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip: Each player seals 1 rival non-character card."
+      }
+    ],
+    "symbols": [
+      "at_void"
+    ]
+  },
+  {
+    "id": "12441",
+    "name": "Valiant Hero",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "79",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 5,
+    "block": 2,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/079-preview.jpg?20240802",
+    "traits": [
+      "Enhance Commit: This attack gets +3 or -3 speed."
+    ],
+    "abilities": [
+      {
+        "id": "Valiant Hero-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Commit: This attack gets +3 or -3 speed."
+      },
+      {
+        "id": "Valiant Hero-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response [Tenacious] Flip: After your rival plays a Blitz ability, cancel it."
+      }
+    ],
+    "symbols": [
+      "at_void"
+    ]
+  },
+  {
+    "id": "12442",
+    "name": "Aquatic Approach",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "82",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 2,
+    "blockZone": "mid",
+    "speed": 4,
+    "damage": 6,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/082-preview.jpg?20240802",
+    "traits": [
+      "Response: After this attack is blocked, ready 1 foundation."
+    ],
+    "abilities": [
+      {
+        "id": "Aquatic Approach-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After this attack is blocked, ready 1 foundation."
+      }
+    ],
+    "symbols": [
+      "at_water"
+    ]
+  },
+  {
+    "id": "12443",
+    "name": "Tangled Grasp",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "83",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 3,
+    "control": 3,
+    "block": 2,
+    "blockZone": "mid",
+    "speed": 3,
+    "damage": 3,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/083-preview.jpg?20240802",
+    "traits": [
+      "Throw"
+    ],
+    "abilities": [
+      {
+        "id": "Tangled Grasp-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: This attack gets +1 speed for each face down card in your card pool."
+      }
+    ],
+    "symbols": [
+      "at_water"
+    ]
+  },
+  {
+    "id": "12444",
+    "name": "Acidic Clutches",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "105",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 4,
+    "blockZone": "mid",
+    "speed": 5,
+    "damage": 3,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/105-preview.jpg?20240802",
+    "traits": [
+      "When you try to block with this card, reduce the speed of your rival's attack to 1."
+    ],
+    "abilities": [
+      {
+        "id": "Acidic Clutches-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "When you try to block with this card, reduce the speed of your rival's attack to 1."
+      }
+    ],
+    "symbols": [
+      "death",
+      "earth",
+      "water"
+    ]
+  },
+  {
+    "id": "12445",
+    "name": "Burning Fury",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "115",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 6,
+    "control": 3,
+    "block": 2,
+    "blockZone": "mid",
+    "speed": 3,
+    "damage": 7,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/115-preview.jpg?20240802",
+    "traits": [
+      "Fury"
+    ],
+    "abilities": [
+      {
+        "id": "Burning Fury-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz Mill 8: This attack gets +1 speed for each attack in your discard pile (max. +5)."
+      }
+    ],
+    "symbols": [
+      "earth",
+      "fire",
+      "void"
+    ]
+  },
+  {
+    "id": "12446",
+    "name": "Gliding Approach",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "126",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 1,
+    "blockZone": "mid",
+    "speed": 4,
+    "damage": 4,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/126-preview.jpg?20240802",
+    "traits": [
+      "Stun: 1"
+    ],
+    "abilities": [
+      {
+        "id": "Gliding Approach-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz Spend 1 momentum: This attack gets +2 to its Stun rating."
+      }
+    ],
+    "symbols": [
+      "air",
+      "order",
+      "void"
+    ]
+  },
+  {
+    "id": "12447",
+    "name": "Integrated Weapons",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "132",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 1,
+    "blockZone": "low",
+    "speed": 3,
+    "damage": 5,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/132-preview.jpg?20240802",
+    "traits": [
+      "Stun: 1",
+      "Tech"
+    ],
+    "abilities": [
+      {
+        "id": "Integrated Weapons-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "Mechagodzilla Response Commit 1 foundation or spend 1 momentum: At the start of the End Phase, remove this card with a Kiryu counter on it."
+      }
+    ],
+    "symbols": [
+      "all",
+      "good",
+      "order"
+    ]
+  },
+  {
+    "id": "12448",
+    "name": "Micro-Oxygen Beam",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "141",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 2,
+    "blockZone": "high",
+    "speed": 4,
+    "damage": 5,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/141-preview.jpg?20240802",
+    "traits": [
+      "Stun: 1"
+    ],
+    "abilities": [
+      {
+        "id": "Micro-Oxygen Beam-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz Remove up to 2 counters from your character: This attack gets +2 damage for each counter removed this way."
+      }
+    ],
+    "symbols": [
+      "death",
+      "life",
+      "water"
+    ]
+  },
+  {
+    "id": "12449",
+    "name": "Silk Cocoon",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "151",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 2,
+    "blockZone": "high",
+    "speed": 4,
+    "damage": 4,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/151-preview.jpg?20240802",
+    "traits": [
+      "Powerful: 2",
+      "Ranged"
+    ],
+    "abilities": [
+      {
+        "id": "Silk Cocoon-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After this attack deals damage, your next attack gets +2 speed."
+      }
+    ],
+    "symbols": [
+      "air",
+      "good",
+      "order"
+    ]
+  },
+  {
+    "id": "12450",
+    "name": "Triple Beam",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "155",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 2,
+    "blockZone": "high",
+    "speed": 4,
+    "damage": 0,
+    "zone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/155-preview.jpg?20240802",
+    "traits": [
+      "Ranged"
+    ],
+    "abilities": [
+      {
+        "id": "Triple Beam-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: This attack gets +1 damage for each foundation in your rival's stage."
+      }
+    ],
+    "symbols": [
+      "all",
+      "death",
+      "evil"
+    ]
+  },
+  {
+    "id": "12451",
+    "name": "Wrecking the City",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "157",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 2,
+    "blockZone": "low",
+    "speed": 4,
+    "damage": 4,
+    "zone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/157-preview.jpg?20240802",
+    "traits": [
+      "Blitz: If you have gained health this turn, this attack gets +1 speed and +1 damage."
+    ],
+    "abilities": [
+      {
+        "id": "Wrecking the City-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If you have gained health this turn, this attack gets +1 speed and +1 damage."
+      },
+      {
+        "id": "Wrecking the City-effect-2",
+        "type": "Static",
+        "cost": 0,
+        "effect": "Deadlock"
+      },
+      {
+        "id": "Wrecking the City-effect-3",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: Destroy 1 rival foundation."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "death",
+      "life"
+    ]
+  },
+  {
+    "id": "12452",
+    "name": "Biollante Arrives",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "160",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 2,
+    "blockZone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/160-preview.jpg?20240802",
+    "traits": [
+      "Face down cards do not count toward progressive difficulty to play this card."
+    ],
+    "abilities": [
+      {
+        "id": "Biollante Arrives-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "Face down cards do not count toward progressive difficulty to play this card."
+      },
+      {
+        "id": "Biollante Arrives-effect-2",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip: Add 1 Power token to your stage."
+      }
+    ],
+    "symbols": [
+      "earth",
+      "life",
+      "water"
+    ]
+  },
+  {
+    "id": "12453",
+    "name": "Blooming Beast",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "161",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 6,
+    "block": 2,
+    "blockZone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/161-preview.jpg?20240802",
+    "traits": [
+      "Enhance Flip: Face down cards do not count toward progressive difficulty to play foundations this turn."
+    ],
+    "abilities": [
+      {
+        "id": "Blooming Beast-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip: Face down cards do not count toward progressive difficulty to play foundations this turn."
+      }
+    ],
+    "symbols": [
+      "earth",
+      "life",
+      "water"
+    ]
+  },
+  {
+    "id": "12454",
+    "name": "Brutal Fighting Style",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "164",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 2,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/164-preview.jpg?20240802",
+    "traits": [
+      "Enhance Remove: Reveal the top card of your deck. This attack gets +X damage. X equals the difficulty of the revealed card."
+    ],
+    "abilities": [
+      {
+        "id": "Brutal Fighting Style-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Remove: Reveal the top card of your deck. This attack gets +X damage. X equals the difficulty of the revealed card."
+      }
+    ],
+    "symbols": [
+      "air",
+      "all",
+      "evil"
+    ]
+  },
+  {
+    "id": "12455",
+    "name": "Combined Perfect Form",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "166",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 3,
+    "blockZone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/166-preview.jpg?20240802",
+    "traits": [
+      "Enhance Flip: This attack gets -2 damage. You may remove 1 counter from your character. If you do, this attack gets -4 damage instead."
+    ],
+    "abilities": [
+      {
+        "id": "Combined Perfect Form-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip: This attack gets -2 damage. You may remove 1 counter from your character. If you do, this attack gets -4 damage instead."
+      }
+    ],
+    "symbols": [
+      "death",
+      "life",
+      "water"
+    ]
+  },
+  {
+    "id": "12456",
+    "name": "Fearsome Durability",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "172",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 3,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/172-preview.jpg?20240802",
+    "traits": [
+      "Deflect: 2"
+    ],
+    "abilities": [
+      {
+        "id": "Fearsome Durability-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After you play this card's Deflect ability, draw 1 card and gain 1 health."
+      }
+    ],
+    "symbols": [
+      "earth",
+      "fire",
+      "life"
+    ]
+  },
+  {
+    "id": "12457",
+    "name": "Godzilla's First Emergence",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "177",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 3,
+    "control": 5,
+    "block": 2,
+    "blockZone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/177-preview.jpg?20240802",
+    "traits": [
+      "Response: After you play this card, add 1 Power token to your stage."
+    ],
+    "abilities": [
+      {
+        "id": "Godzilla's First Emergence-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After you play this card, add 1 Power token to your stage."
+      },
+      {
+        "id": "Godzilla's First Emergence-effect-2",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance: Your attack with printed difficulty 5 or greater gets +1 speed."
+      }
+    ],
+    "symbols": [
+      "earth",
+      "fire",
+      "water"
+    ]
+  },
+  {
+    "id": "12458",
+    "name": "Recombining Body",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "180",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 4,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/180-preview.jpg?20240802",
+    "traits": [
+      "Deflect: 2"
+    ],
+    "abilities": [
+      {
+        "id": "Recombining Body-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance [Tenacious]: Add this card to the top of your deck."
+      }
+    ],
+    "symbols": [
+      "death",
+      "earth",
+      "water"
+    ]
+  },
+  {
+    "id": "12459",
+    "name": "Unyielding Force",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "184",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 5,
+    "block": 2,
+    "blockZone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/184-preview.jpg?20240802",
+    "traits": [
+      "Response: At the start of your Combat Phase, add 1 Power token to your stage. If your rival has 10 or more foundations, add 2 Power tokens to your stage instead."
+    ],
+    "abilities": [
+      {
+        "id": "Unyielding Force-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: At the start of your Combat Phase, add 1 Power token to your stage. If your rival has 10 or more foundations, add 2 Power tokens to your stage instead."
+      },
+      {
+        "id": "Unyielding Force-effect-2",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Commit: Your next check gets +2."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "earth",
+      "fire"
+    ]
+  },
+  {
+    "id": "12460",
+    "name": "Wrathful Spirit",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "185",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 3,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/185-preview.jpg?20240802",
+    "traits": [
+      "Enhance Flip: If your character is committed, this attack gets +2 or -2 speed."
+    ],
+    "abilities": [
+      {
+        "id": "Wrathful Spirit-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip: If your character is committed, this attack gets +2 or -2 speed."
+      }
+    ],
+    "symbols": [
+      "air",
+      "order",
+      "void"
+    ]
+  },
+  {
+    "id": "12461",
+    "name": "SpaceGodzilla, Bio-Quartz Monster",
+    "type": "Character",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "15",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 0,
+    "control": 0,
+    "block": 0,
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/015-preview.jpg?20240802",
+    "traits": [
+      "Giant",
+      "Monster"
+    ],
+    "abilities": [
+      {
+        "id": "SpaceGodzilla, Bio-Quartz Monster-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "First Form Spend 1 momentum: Your checks to play attacks with printed difficulty 5 or greater get +1. Add 2 Power tokens to your stage."
+      },
+      {
+        "id": "SpaceGodzilla, Bio-Quartz Monster-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response Commit: After your rival makes a check to play a non-foundation card, that check gets -3. Failing that check does not end the Combat Phase. If your rival passes the check, add the top card of your deck to your momentum."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "evil",
+      "void"
+    ],
+    "handsize": 6,
+    "health": 32
+  },
+  {
+    "id": "12462",
+    "name": "Paired Beams",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "29",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 2,
+    "block": 1,
+    "blockZone": "mid",
+    "speed": 5,
+    "damage": 4,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/029-preview.jpg?20240802",
+    "traits": [
+      "Ranged"
+    ],
+    "abilities": [
+      {
+        "id": "Paired Beams-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz Mill 2: This attack gets +X damage. X equals the total printed difficulty of the cards milled this way."
+      },
+      {
+        "id": "Paired Beams-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: At the start of the End Phase, add this card to your momentum."
+      }
+    ],
+    "symbols": [
+      "at_chaos"
+    ]
+  },
+  {
+    "id": "12463",
+    "name": "The Power of SpaceGodzilla",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "52",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 2,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/052-preview.jpg?20240802",
+    "traits": [
+      "Response Sacrifice, sacrifice 2 Power tokens: After your rival makes a check, that check gets -4."
+    ],
+    "abilities": [
+      {
+        "id": "The Power of SpaceGodzilla-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response Sacrifice, sacrifice 2 Power tokens: After your rival makes a check, that check gets -4."
+      },
+      {
+        "id": "The Power of SpaceGodzilla-effect-2",
+        "type": "Deadlock",
+        "cost": 0,
+        "effect": "Deadlock Enhance [Your turn]: Add 1 Power token to your stage."
+      }
+    ],
+    "symbols": [
+      "at_evil"
+    ]
+  },
+  {
+    "id": "12464",
+    "name": "Power of the Monsters",
+    "type": "Action",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "100",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 2,
+    "blockZone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/100-preview.jpg?20240802",
+    "traits": [
+      "Breaker: 1"
+    ],
+    "abilities": [
+      {
+        "id": "Power of the Monsters-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response Sacrifice 1 foundation: After your rival plays the same ability on the same card for the second time or greater this turn, seal 1 card in their stage. Add 1 Power token to your stage."
+      }
+    ],
+    "symbols": [
+      "earth",
+      "order",
+      "void"
+    ]
+  },
+  {
+    "id": "12465",
+    "name": "Bite and Claw",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "110",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 1,
+    "blockZone": "mid",
+    "speed": 4,
+    "damage": 6,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/110-preview.jpg?20240802",
+    "traits": [
+      "Fury",
+      "Punch"
+    ],
+    "abilities": [
+      {
+        "id": "Bite and Claw-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz Sacrifice 1 Power token: This attack gets +4 speed."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "evil",
+      "void"
+    ]
+  },
+  {
+    "id": "12466",
+    "name": "Mechanical Monster",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "140",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 1,
+    "blockZone": "mid",
+    "speed": 3,
+    "damage": 7,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/140-preview.jpg?20240802",
+    "traits": [
+      "Powerful: 3",
+      "Ranged",
+      "Tech"
+    ],
+    "abilities": [
+      {
+        "id": "Mechanical Monster-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: Your rival commits 1 foundation. If they have 10 or more foundations, commit 1 rival foundation."
+      },
+      {
+        "id": "Mechanical Monster-effect-2",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: This attack gets +1 speed for each committed rival foundation."
+      }
+    ],
+    "symbols": [
+      "all",
+      "fire",
+      "order"
+    ]
+  },
+  {
+    "id": "12467",
+    "name": "Robert",
+    "type": "Character",
+    "set": "Set 70 - Challenger: King of Fighters XV",
+    "setName": "Challenger: King of Fighters XV",
+    "setNumber": "70",
+    "cardNumber": "100",
+    "rarity": "",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 6,
+    "control": 6,
+    "block": 0,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/kf0x/100-preview.jpg?20240802",
+    "traits": [
+      "Enhance Check 4: Your Kick attack gets +1 speed for each other attack in your card pool."
+    ],
+    "abilities": [
+      {
+        "id": "Robert-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Check 4: Your Kick attack gets +1 speed for each other attack in your card pool."
+      },
+      {
+        "id": "Robert-effect-2",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance: Your Kick attack gains Powerful: X. X equals the number of face up attacks in your card pool. You may discard up to 2 cards as though you were spending momentum to pay for this attack's Powerful ability."
+      }
+    ],
+    "symbols": [
+      "air",
+      "death",
+      "order"
+    ],
+    "handsize": 6,
+    "health": 29
+  },
+  {
+    "id": "12468",
+    "name": "Ryo",
+    "type": "Character",
+    "set": "Set 70 - Challenger: King of Fighters XV",
+    "setName": "Challenger: King of Fighters XV",
+    "setNumber": "70",
+    "cardNumber": "101",
+    "rarity": "",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 6,
+    "control": 6,
+    "block": 0,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/kf0x/101-preview.jpg?20240802",
+    "traits": [
+      "Enhance: Your Punch attack gets +1 damage for each attack in your card pool. You may discard 1 card. If you do, this attack gets +1 speed for each attack in your card pool."
+    ],
+    "abilities": [
+      {
+        "id": "Ryo-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance: Your Punch attack gets +1 damage for each attack in your card pool. You may discard 1 card. If you do, this attack gets +1 speed for each attack in your card pool."
+      },
+      {
+        "id": "Ryo-effect-2",
+        "type": "Static",
+        "cost": 0,
+        "effect": "First"
+      },
+      {
+        "id": "Ryo-effect-3",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance: If your Punch attack is completely blocked, your rival loses health equal to its printed damage. Only playable if you have no cards in your hand."
+      }
+    ],
+    "symbols": [
+      "air",
+      "fire",
+      "order"
+    ],
+    "handsize": 6,
+    "health": 28
+  },
+  {
+    "id": "12469",
+    "name": "King, The Beautiful Kick's Illusion",
+    "type": "Character",
+    "set": "Set 70 - Challenger: King of Fighters XV",
+    "setName": "Challenger: King of Fighters XV",
+    "setNumber": "70",
+    "cardNumber": "102",
+    "rarity": "",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 0,
+    "control": 0,
+    "block": 0,
+    "imageUrl": "https://uvsultra.online/images/extensions/kf0x/102-preview.jpg?20240802",
+    "traits": [
+      "Enhance [Your attack, Tenacious]: Your non-Throw attack gains Kick. If you have 10 or less health, your Kick attack gets +2 speed and +2 damage. Gain 1 health."
+    ],
+    "abilities": [
+      {
+        "id": "King, The Beautiful Kick's Illusion-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance [Your attack, Tenacious]: Your non-Throw attack gains Kick. If you have 10 or less health, your Kick attack gets +2 speed and +2 damage. Gain 1 health."
+      },
+      {
+        "id": "King, The Beautiful Kick's Illusion-effect-2",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Commit: Your rival commits 1 foundation for each attack in your card pool."
+      }
+    ],
+    "symbols": [
+      "air",
+      "life",
+      "order"
+    ],
+    "handsize": 7,
+    "health": 20
+  },
+  {
+    "id": "12470",
+    "name": "Sacred Guardian",
+    "type": "Action",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "102",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 2,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/102-preview.jpg?20240802",
+    "traits": [
+      "Breaker: 1"
+    ],
+    "abilities": [
+      {
+        "id": "Sacred Guardian-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "If you have no ready foundations, this card gets -2 to its block modifier."
+      },
+      {
+        "id": "Sacred Guardian-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response Remove: After you block with this card, draw 2 cards, discard 1 card, and gain 2 health."
+      }
+    ],
+    "symbols": [
+      "air",
+      "good",
+      "life"
+    ]
+  },
+  {
+    "id": "12471",
+    "name": "History's Greatest Monster",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "187",
+    "rarity": "",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 3,
+    "control": 5,
+    "block": 2,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/187-preview.jpg?20240802",
+    "traits": [
+      "Response [Once per turn, Tenacious]: After you play a card with printed difficulty 5 or greater, ready this card."
+    ],
+    "abilities": [
+      {
+        "id": "History's Greatest Monster-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response [Once per turn, Tenacious]: After you play a card with printed difficulty 5 or greater, ready this card."
+      },
+      {
+        "id": "History's Greatest Monster-effect-2",
+        "type": "Deadlock",
+        "cost": 0,
+        "effect": "Deadlock Enhance Commit: Your attack gains Throw."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "earth",
+      "water"
+    ]
+  },
+  {
+    "id": "12472",
+    "name": "Hovering Above",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "20",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 2,
+    "blockZone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/020-preview.jpg?20240802",
+    "traits": [
+      "Enhance Flip: If your rival has cycled this game, this attack gets +4 speed."
+    ],
+    "abilities": [
+      {
+        "id": "Hovering Above-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip: If your rival has cycled this game, this attack gets +4 speed."
+      }
+    ],
+    "symbols": [
+      "at_air"
+    ]
+  },
+  {
+    "id": "12473",
+    "name": "Destoroyah Emerges",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "37",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 3,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/037-preview.jpg?20240802",
+    "traits": [
+      "First Enhance [Your turn] Sacrifice, sacrifice X Power tokens: Destroy 1 rival foundation with difficulty X."
+    ],
+    "abilities": [
+      {
+        "id": "Destoroyah Emerges-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "First Enhance [Your turn] Sacrifice, sacrifice X Power tokens: Destroy 1 rival foundation with difficulty X."
+      },
+      {
+        "id": "Destoroyah Emerges-effect-2",
+        "type": "Deadlock",
+        "cost": 0,
+        "effect": "Deadlock Enhance [Your turn]: Add 1 Power token to your stage."
+      }
+    ],
+    "symbols": [
+      "at_death"
+    ]
+  },
+  {
+    "id": "12474",
+    "name": "Defiant Roar",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "42",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 3,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/042-preview.jpg?20240802",
+    "traits": [
+      "Enhance Flip, commit 1 Power token: Draw 1 card."
+    ],
+    "abilities": [
+      {
+        "id": "Defiant Roar-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip, commit 1 Power token: Draw 1 card."
+      }
+    ],
+    "symbols": [
+      "at_earth"
+    ]
+  },
+  {
+    "id": "12475",
+    "name": "Monster Swing",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "54",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 2,
+    "blockZone": "mid",
+    "speed": 4,
+    "damage": 4,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/054-preview.jpg?20240802",
+    "traits": [
+      "Slam",
+      "Weapon"
+    ],
+    "abilities": [
+      {
+        "id": "Monster Swing-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "Monster Blitz Lose 2 health: This attack gets +4 speed or +4 damage."
+      },
+      {
+        "id": "Monster Swing-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After this attack is blocked, your rival flips 1 foundation."
+      }
+    ],
+    "symbols": [
+      "at_fire"
+    ]
+  },
+  {
+    "id": "12476",
+    "name": "Harmonious Spirit",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "61",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 2,
+    "blockZone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/061-preview.jpg?20240802",
+    "traits": [
+      "Enhance Flip: If your rival has cycled this game, add 1 card from your discard pile to your hand."
+    ],
+    "abilities": [
+      {
+        "id": "Harmonious Spirit-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip: If your rival has cycled this game, add 1 card from your discard pile to your hand."
+      }
+    ],
+    "symbols": [
+      "at_good"
+    ]
+  },
+  {
+    "id": "12477",
+    "name": "Gale-Force Winds",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "64",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 2,
+    "blockZone": "high",
+    "speed": 5,
+    "damage": 4,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/064-preview.jpg?20240802",
+    "traits": [
+      "Ranged"
+    ],
+    "abilities": [
+      {
+        "id": "Gale-Force Winds-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If you have a Power token in your stage, gain 2 health."
+      }
+    ],
+    "symbols": [
+      "at_life"
+    ]
+  },
+  {
+    "id": "12478",
+    "name": "Scattering Gust",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "65",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 2,
+    "blockZone": "high",
+    "speed": 5,
+    "damage": 4,
+    "zone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/065-preview.jpg?20240802",
+    "traits": [
+      "Ranged"
+    ],
+    "abilities": [
+      {
+        "id": "Scattering Gust-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: Gain 2 health. If you are at maximum health, this attack gets +2 damage."
+      }
+    ],
+    "symbols": [
+      "at_life"
+    ]
+  },
+  {
+    "id": "12479",
+    "name": "Multiple Interlocking Rockets",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "71",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 3,
+    "blockZone": "mid",
+    "speed": 0,
+    "damage": 5,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/071-preview.jpg?20240802",
+    "traits": [
+      "Ranged",
+      "Stun: 3",
+      "Tech"
+    ],
+    "abilities": [],
+    "symbols": [
+      "at_order"
+    ]
+  },
+  {
+    "id": "12480",
+    "name": "Advanced Preparations",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "72",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 2,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/072-preview.jpg?20240802",
+    "traits": [
+      "Enhance Flip: If your rival has cycled this game, commit 2 rival foundations."
+    ],
+    "abilities": [
+      {
+        "id": "Advanced Preparations-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip: If your rival has cycled this game, commit 2 rival foundations."
+      }
+    ],
+    "symbols": [
+      "at_order"
+    ]
+  },
+  {
+    "id": "12481",
+    "name": "Overwhelming Force",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "75",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 2,
+    "blockZone": "low",
+    "speed": 3,
+    "damage": 5,
+    "zone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/075-preview.jpg?20240802",
+    "traits": [
+      "Punch"
+    ],
+    "abilities": [
+      {
+        "id": "Overwhelming Force-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If you have a Power token in your stage, seal 1 rival foundation."
+      }
+    ],
+    "symbols": [
+      "at_void"
+    ]
+  },
+  {
+    "id": "12482",
+    "name": "Intergalactic Monster",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "77",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 2,
+    "blockZone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/077-preview.jpg?20240802",
+    "traits": [
+      "Enhance Flip: If your rival has cycled this game, they discard 1 card."
+    ],
+    "abilities": [
+      {
+        "id": "Intergalactic Monster-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip: If your rival has cycled this game, they discard 1 card."
+      }
+    ],
+    "symbols": [
+      "at_void"
+    ]
+  },
+  {
+    "id": "12483",
+    "name": "Total Destruction",
+    "type": "Action",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "103",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 8,
+    "control": 4,
+    "block": 2,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/103-preview.jpg?20240802",
+    "traits": [
+      "First Form Remove: Destroy all assets, backups and foundations in play. Add 2 Power tokens to your stage. Your Combat Phase ends."
+    ],
+    "abilities": [
+      {
+        "id": "Total Destruction-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "First Form Remove: Destroy all assets, backups and foundations in play. Add 2 Power tokens to your stage. Your Combat Phase ends."
+      },
+      {
+        "id": "Total Destruction-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response Remove: After you block with this card, Ruin 1."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "death",
+      "evil"
+    ]
+  },
+  {
+    "id": "12484",
+    "name": "Alien Incursion",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "108",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 3,
+    "control": 3,
+    "block": 1,
+    "blockZone": "mid",
+    "speed": 3,
+    "damage": 3,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/108-preview.jpg?20240802",
+    "traits": [
+      "Ranged",
+      "Tech"
+    ],
+    "abilities": [
+      {
+        "id": "Alien Incursion-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: Look at the top card of your deck. You may mill 1."
+      }
+    ],
+    "symbols": [
+      "all",
+      "evil",
+      "order"
+    ]
+  },
+  {
+    "id": "12485",
+    "name": "Bug Bite",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "114",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 3,
+    "control": 3,
+    "block": 0,
+    "blockZone": "high",
+    "speed": 1,
+    "damage": 5,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/114-preview.jpg?20240802",
+    "traits": [
+      "Blitz: Add 1 card from your discard pile to the top of your deck."
+    ],
+    "abilities": [
+      {
+        "id": "Bug Bite-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: Add 1 card from your discard pile to the top of your deck."
+      },
+      {
+        "id": "Bug Bite-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response Spend 1 momentum: After you block with this card, ready your character."
+      }
+    ],
+    "symbols": [
+      "air",
+      "good",
+      "order"
+    ]
+  },
+  {
+    "id": "12486",
+    "name": "Corona Beam",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "116",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 1,
+    "blockZone": "high",
+    "speed": 5,
+    "damage": 6,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/116-preview.jpg?20240802",
+    "traits": [
+      "Breaker: 1"
+    ],
+    "abilities": [
+      {
+        "id": "Corona Beam-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If the check to play this card was modified, add 1 Power token to your stage."
+      },
+      {
+        "id": "Corona Beam-effect-2",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz Commit up to 2 Power tokens: Seal 1 rival foundation for each Power token committed this way."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "evil",
+      "void"
+    ]
+  },
+  {
+    "id": "12487",
+    "name": "Fully-Charged Blast",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "124",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 7,
+    "control": 4,
+    "block": 1,
+    "blockZone": "mid",
+    "speed": 6,
+    "damage": 6,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/124-preview.jpg?20240802",
+    "traits": [
+      "Ranged"
+    ],
+    "abilities": [
+      {
+        "id": "Fully-Charged Blast-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz Sacrifice 2 foundations: Add 3 Power tokens to your stage."
+      },
+      {
+        "id": "Fully-Charged Blast-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After you sacrifice 1 or more Power tokens, this attack gets +1 speed."
+      }
+    ],
+    "symbols": [
+      "earth",
+      "good",
+      "water"
+    ]
+  },
+  {
+    "id": "12488",
+    "name": "Fusion Chest Cannon",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "125",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 1,
+    "blockZone": "mid",
+    "speed": 5,
+    "damage": 5,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/125-preview.jpg?20240802",
+    "traits": [
+      "Breaker: 1",
+      "Charge",
+      "Ranged",
+      "Tech"
+    ],
+    "abilities": [
+      {
+        "id": "Fusion Chest Cannon-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After this attack deals damage to a character, your rival commits 2 foundations. Freeze 2 rival foundations."
+      },
+      {
+        "id": "Fusion Chest Cannon-effect-2",
+        "type": "Static",
+        "cost": 0,
+        "effect": "Mechagodzilla Response [Card Pool]: At the start of the End Phase, remove this card with a Kiryu counter on it. Only playable if you blocked with this card this turn."
+      }
+    ],
+    "symbols": [
+      "all",
+      "good",
+      "order"
+    ]
+  },
+  {
+    "id": "12489",
+    "name": "Jet Haymaker",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "133",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 2,
+    "blockZone": "mid",
+    "speed": 0,
+    "damage": 4,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/133-preview.jpg?20240802",
+    "traits": [
+      "Deadlock Powerful: 3",
+      "Punch",
+      "Tech"
+    ],
+    "abilities": [
+      {
+        "id": "Jet Haymaker-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: Add 2 cards from a player's discard pile to the bottom of their deck in any order."
+      },
+      {
+        "id": "Jet Haymaker-effect-2",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: This attack gets +1 speed for each foundation in your rival's stage."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "good",
+      "void"
+    ]
+  },
+  {
+    "id": "12490",
+    "name": "Jet Uppercut",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "134",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 2,
+    "blockZone": "low",
+    "speed": 5,
+    "damage": 3,
+    "zone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/134-preview.jpg?20240802",
+    "traits": [
+      "Deadlock Stun: 2",
+      "Punch",
+      "Tech"
+    ],
+    "abilities": [
+      {
+        "id": "Jet Uppercut-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: Add up to 4 cards from your discard pile to the bottom of your deck in any order. This attack gets +1 damage for each non-attack card added this way."
+      },
+      {
+        "id": "Jet Uppercut-effect-2",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If the check to play this card was modified, draw 1 card."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "good",
+      "void"
+    ]
+  },
+  {
+    "id": "12491",
+    "name": "Malevolent Slash",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "137",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 1,
+    "blockZone": "high",
+    "speed": 4,
+    "damage": 6,
+    "zone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/137-preview.jpg?20240802",
+    "traits": [
+      "Fury",
+      "Punch",
+      "Weapon"
+    ],
+    "abilities": [
+      {
+        "id": "Malevolent Slash-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If you have 4 or more cards in your removed pile, look at the top 3 cards of your deck and put them back in any order."
+      }
+    ],
+    "symbols": [
+      "air",
+      "all",
+      "evil"
+    ]
+  },
+  {
+    "id": "12492",
+    "name": "Monumental Dropkick",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "144",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 2,
+    "blockZone": "mid",
+    "speed": 5,
+    "damage": 4,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/144-preview.jpg?20240802",
+    "traits": [
+      "Fury",
+      "Kick",
+      "Slam"
+    ],
+    "abilities": [
+      {
+        "id": "Monumental Dropkick-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If you have 2 or more Power tokens in your stage, draw 2 cards. Discard 2 cards."
+      },
+      {
+        "id": "Monumental Dropkick-effect-2",
+        "type": "Static",
+        "cost": 0,
+        "effect": "Deadlock"
+      },
+      {
+        "id": "Monumental Dropkick-effect-3",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: Add 3 Power tokens to your stage."
+      }
+    ],
+    "symbols": [
+      "earth",
+      "fire",
+      "water"
+    ]
+  },
+  {
+    "id": "12493",
+    "name": "Queen of the Monsters",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "148",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 1,
+    "blockZone": "low",
+    "speed": 4,
+    "damage": 7,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/148-preview.jpg?20240802",
+    "traits": [
+      "Charge",
+      "Ranged"
+    ],
+    "abilities": [
+      {
+        "id": "Queen of the Monsters-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz Spend 1 momentum: Add 1 foundation from your discard pile to your card pool and draw 1 card."
+      },
+      {
+        "id": "Queen of the Monsters-effect-2",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: Build 1 card from your card pool face up or face down."
+      }
+    ],
+    "symbols": [
+      "air",
+      "earth",
+      "good"
+    ]
+  },
+  {
+    "id": "12494",
+    "name": "Series of Strikes",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "150",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 3,
+    "control": 3,
+    "block": 1,
+    "blockZone": "high",
+    "speed": 2,
+    "damage": 4,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/150-preview.jpg?20240802",
+    "traits": [
+      "Punch",
+      "Tech"
+    ],
+    "abilities": [
+      {
+        "id": "Series of Strikes-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: Add 3 non-attack cards from your discard pile to the bottom of your deck in a random order."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "good",
+      "void"
+    ]
+  },
+  {
+    "id": "12495",
+    "name": "Sky-Piercing Heat Ray",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "153",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 1,
+    "blockZone": "mid",
+    "speed": 4,
+    "damage": 5,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/153-preview.jpg?20240802",
+    "traits": [
+      "Ranged"
+    ],
+    "abilities": [
+      {
+        "id": "Sky-Piercing Heat Ray-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: This attack gets +1 speed and +1 damage for each other card with printed difficulty 5 or greater in your card pool."
+      }
+    ],
+    "symbols": [
+      "earth",
+      "fire",
+      "water"
+    ]
+  },
+  {
+    "id": "12496",
+    "name": "Godzilla vs Mechagodzilla",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "175",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 3,
+    "control": 5,
+    "block": 3,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/175-preview.jpg?20240802",
+    "traits": [
+      "Unique"
+    ],
+    "abilities": [
+      {
+        "id": "Godzilla vs Mechagodzilla-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "Mechagodzilla"
+      },
+      {
+        "id": "Godzilla vs Mechagodzilla-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After you check this card, remove it with a Kiryu counter on it."
+      },
+      {
+        "id": "Godzilla vs Mechagodzilla-effect-3",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response Commit: After you block with a card, return it to your hand."
+      }
+    ],
+    "symbols": [
+      "all",
+      "good",
+      "order"
+    ]
+  },
+  {
+    "id": "12497",
+    "name": "Numbers Advantage",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "179",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 3,
+    "control": 5,
+    "block": 2,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/179-preview.jpg?20240802",
+    "traits": [
+      "Enhance Commit: This attack gets +1 damage for each card in your removed pile (max. +5)."
+    ],
+    "abilities": [
+      {
+        "id": "Numbers Advantage-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Commit: This attack gets +1 damage for each card in your removed pile (max. +5)."
+      },
+      {
+        "id": "Numbers Advantage-effect-2",
+        "type": "Static",
+        "cost": 0,
+        "effect": "Deadlock"
+      },
+      {
+        "id": "Numbers Advantage-effect-3",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After you play this card, build it."
+      }
+    ],
+    "symbols": [
+      "all",
+      "death",
+      "evil"
+    ]
+  },
+  {
+    "id": "12498",
+    "name": "Soaring in the Skies",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "182",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 3,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/182-preview.jpg?20240802",
+    "traits": [
+      "Enhance: Your  attack gets +1 speed."
+    ],
+    "abilities": [
+      {
+        "id": "Soaring in the Skies-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance: Your  attack gets +1 speed."
+      }
+    ],
+    "symbols": [
+      "air",
+      "fire",
+      "void"
+    ]
+  },
+  {
+    "id": "12499",
+    "name": "Horn Stab",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "34",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 6,
+    "control": 3,
+    "block": 2,
+    "blockZone": "mid",
+    "speed": 7,
+    "damage": 6,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/034-preview.jpg?20240802",
+    "traits": [
+      "Powerful: 2",
+      "Slam"
+    ],
+    "abilities": [
+      {
+        "id": "Horn Stab-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "Deadlock"
+      },
+      {
+        "id": "Horn Stab-effect-2",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: Ruin 3."
+      }
+    ],
+    "symbols": [
+      "at_death"
+    ]
+  },
+  {
+    "id": "12500",
+    "name": "Sweeping Destruction",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "35",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 6,
+    "control": 3,
+    "block": 2,
+    "blockZone": "low",
+    "speed": 5,
+    "damage": 6,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/035-preview.jpg?20240802",
+    "traits": [
+      "Ranged"
+    ],
+    "abilities": [
+      {
+        "id": "Sweeping Destruction-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: Your rival sacrifices 1 foundation."
+      }
+    ],
+    "symbols": [
+      "at_death"
+    ]
+  },
+  {
+    "id": "12501",
+    "name": "Hold 'Em Down",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "39",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 1,
+    "blockZone": "mid",
+    "speed": 1,
+    "damage": 5,
+    "zone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/039-preview.jpg?20240802",
+    "traits": [
+      "Throw"
+    ],
+    "abilities": [
+      {
+        "id": "Hold 'Em Down-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: Your next attack gets +2 speed."
+      }
+    ],
+    "symbols": [
+      "at_earth"
+    ]
+  },
+  {
+    "id": "12502",
+    "name": "Shrouded Swing",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "40",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 1,
+    "blockZone": "mid",
+    "speed": 3,
+    "damage": 6,
+    "zone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/040-preview.jpg?20240802",
+    "traits": [
+      "Blitz: If you have a Power token in your stage, flip 1 rival foundation."
+    ],
+    "abilities": [
+      {
+        "id": "Shrouded Swing-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If you have a Power token in your stage, flip 1 rival foundation."
+      }
+    ],
+    "symbols": [
+      "at_earth"
+    ]
+  },
+  {
+    "id": "12503",
+    "name": "Benevolent Kaiju",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "60",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 3,
+    "blockZone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/060-preview.jpg?20240802",
+    "traits": [
+      "Enhance Commit: This attack gets -2 speed. If it has the  symbol, it gets -3 speed instead."
+    ],
+    "abilities": [
+      {
+        "id": "Benevolent Kaiju-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Commit: This attack gets -2 speed. If it has the  symbol, it gets -3 speed instead."
+      }
+    ],
+    "symbols": [
+      "at_good"
+    ]
+  },
+  {
+    "id": "12504",
+    "name": "Unnatural Growth",
+    "type": "Action",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "80",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 0,
+    "control": 5,
+    "block": 2,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/080-preview.jpg?20240802",
+    "traits": [
+      "First Enhance Remove: Each player adds the top card of their deck to their card pool."
+    ],
+    "abilities": [
+      {
+        "id": "Unnatural Growth-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "First Enhance Remove: Each player adds the top card of their deck to their card pool."
+      }
+    ],
+    "symbols": [
+      "at_water"
+    ]
+  },
+  {
+    "id": "12505",
+    "name": "Air Force Engage",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "86",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 2,
+    "block": 1,
+    "blockZone": "mid",
+    "speed": 6,
+    "damage": 4,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/086-preview.jpg?20240802",
+    "traits": [
+      "Ranged",
+      "Weapon"
+    ],
+    "abilities": [
+      {
+        "id": "Air Force Engage-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz Sacrifice 1 foundation: This attack gets +2 damage."
+      },
+      {
+        "id": "Air Force Engage-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After this attack deals damage, add 1  card from your discard pile to your hand."
+      }
+    ],
+    "symbols": [
+      "infinity"
+    ]
+  },
+  {
+    "id": "12506",
+    "name": "Engage the Monster",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "87",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 1,
+    "blockZone": "low",
+    "speed": 5,
+    "damage": 3,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/087-preview.jpg?20240802",
+    "traits": [
+      "Ranged",
+      "Weapon"
+    ],
+    "abilities": [
+      {
+        "id": "Engage the Monster-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If your rival has 5 or more Power tokens, they sacrifice 2 Power tokens. Otherwise, they sacrifice 1 Power token."
+      }
+    ],
+    "symbols": [
+      "infinity"
+    ]
+  },
+  {
+    "id": "12507",
+    "name": "Ground Forces Engage",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "88",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 1,
+    "blockZone": "high",
+    "speed": 4,
+    "damage": 5,
+    "zone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/088-preview.jpg?20240802",
+    "traits": [
+      "Ranged",
+      "Stun: 1",
+      "Weapon"
+    ],
+    "abilities": [
+      {
+        "id": "Ground Forces Engage-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: Your next attack gets +2 speed. If your rival has 10 or more foundations, it gets +5 speed instead."
+      }
+    ],
+    "symbols": [
+      "infinity"
+    ]
+  },
+  {
+    "id": "12508",
+    "name": "Humanity Fights On",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "89",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 13,
+    "control": 4,
+    "block": 0,
+    "blockZone": "mid",
+    "speed": 7,
+    "damage": 7,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/089-preview.jpg?20240802",
+    "traits": [
+      "Powerful: 3"
+    ],
+    "abilities": [
+      {
+        "id": "Humanity Fights On-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "This card gets -1 difficulty for each  card in your stage."
+      },
+      {
+        "id": "Humanity Fights On-effect-2",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: Change the zone of this attack."
+      }
+    ],
+    "symbols": [
+      "infinity"
+    ]
+  },
+  {
+    "id": "12509",
+    "name": "Repelling Fire",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "90",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 6,
+    "control": 4,
+    "block": 2,
+    "blockZone": "mid",
+    "speed": 5,
+    "damage": 6,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/090-preview.jpg?20240802",
+    "traits": [
+      "Ranged"
+    ],
+    "abilities": [],
+    "symbols": [
+      "infinity"
+    ]
+  },
+  {
+    "id": "12510",
+    "name": "Combat Submarine",
+    "type": "Backup",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "91",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 1,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/091-preview.jpg?20240802",
+    "traits": [
+      "Enhance Commit: Your attack gets +4 damage. Only playable if you have 7 or or more  cards in your stage."
+    ],
+    "abilities": [
+      {
+        "id": "Combat Submarine-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Commit: Your attack gets +4 damage. Only playable if you have 7 or or more  cards in your stage."
+      }
+    ],
+    "symbols": [
+      "infinity"
+    ]
+  },
+  {
+    "id": "12511",
+    "name": "Fighter Jets",
+    "type": "Backup",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "92",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 1,
+    "blockZone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/092-preview.jpg?20240802",
+    "traits": [
+      "Enhance Commit: This attack gets +1 or -2 speed. Your rival sacrifices 1 Power token."
+    ],
+    "abilities": [
+      {
+        "id": "Fighter Jets-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Commit: This attack gets +1 or -2 speed. Your rival sacrifices 1 Power token."
+      }
+    ],
+    "symbols": [
+      "infinity"
+    ]
+  },
+  {
+    "id": "12512",
+    "name": "Ancient Research",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "93",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 5,
+    "block": 2,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/093-preview.jpg?20240802",
+    "traits": [
+      "Tech"
+    ],
+    "abilities": [
+      {
+        "id": "Ancient Research-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Sacrifice: Add 1  card from your card pool to your momentum."
+      }
+    ],
+    "symbols": [
+      "infinity"
+    ]
+  },
+  {
+    "id": "12513",
+    "name": "Defensive Preparations",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "94",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 2,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/094-preview.jpg?20240802",
+    "traits": [
+      "Enhance Commit: This attack gets -2 speed. If you have 3 or more  cards in your stage, it gets -3 speed instead."
+    ],
+    "abilities": [
+      {
+        "id": "Defensive Preparations-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Commit: This attack gets -2 speed. If you have 3 or more  cards in your stage, it gets -3 speed instead."
+      }
+    ],
+    "symbols": [
+      "infinity"
+    ]
+  },
+  {
+    "id": "12514",
+    "name": "Final Wars",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "95",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 4,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/095-preview.jpg?20240802",
+    "traits": [
+      "Unique"
+    ],
+    "abilities": [
+      {
+        "id": "Final Wars-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "While this card is in your stage, all attacks get +1 damage."
+      },
+      {
+        "id": "Final Wars-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response [Once per turn]: After your attack deals damage, draw 1 card."
+      }
+    ],
+    "symbols": [
+      "infinity"
+    ]
+  },
+  {
+    "id": "12515",
+    "name": "High Guard",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "96",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 0,
+    "control": 5,
+    "block": 3,
+    "blockZone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/096-preview.jpg?20240802",
+    "traits": [
+      "text original",
+      "text errata"
+    ],
+    "abilities": [],
+    "symbols": [
+      "infinity"
+    ]
+  },
+  {
+    "id": "12516",
+    "name": "Low Guard",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "97",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 0,
+    "control": 5,
+    "block": 3,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/097-preview.jpg?20240802",
+    "traits": [
+      "text original",
+      "text errata"
+    ],
+    "abilities": [],
+    "symbols": [
+      "infinity"
+    ]
+  },
+  {
+    "id": "12517",
+    "name": "Strategy Meeting",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "98",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 2,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/098-preview.jpg?20240802",
+    "traits": [
+      "Enhance Flip: Look at the top card of your deck. If you have 3 or more other  cards in your stage, you may draw 1 card."
+    ],
+    "abilities": [
+      {
+        "id": "Strategy Meeting-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip: Look at the top card of your deck. If you have 3 or more other  cards in your stage, you may draw 1 card."
+      }
+    ],
+    "symbols": [
+      "infinity"
+    ]
+  },
+  {
+    "id": "12518",
+    "name": "Bladed Uppercut",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "111",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 1,
+    "blockZone": "mid",
+    "speed": 4,
+    "damage": 4,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/111-preview.jpg?20240802",
+    "traits": [
+      "EX: 2",
+      "Frenzy",
+      "Fury",
+      "Powerful: 2",
+      "Punch",
+      "Stun: 1",
+      "Weapon"
+    ],
+    "abilities": [
+      {
+        "id": "Bladed Uppercut-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If your rival has 15 or less health, each of this attack's keywords gets +1 to its rating."
+      }
+    ],
+    "symbols": [
+      "air",
+      "all",
+      "evil"
+    ]
+  },
+  {
+    "id": "12519",
+    "name": "Flying Menace",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "121",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 2,
+    "blockZone": "mid",
+    "speed": 5,
+    "damage": 5,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/121-preview.jpg?20240802",
+    "traits": [
+      "Breaker: 1"
+    ],
+    "abilities": [
+      {
+        "id": "Flying Menace-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After this attack deals damage, add 2 Destoroyah counters to your character."
+      }
+    ],
+    "symbols": [
+      "death",
+      "life",
+      "water"
+    ]
+  },
+  {
+    "id": "12520",
+    "name": "Hammer-Hand Pummel",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "130",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 2,
+    "blockZone": "mid",
+    "speed": 4,
+    "damage": 4,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/130-preview.jpg?20240802",
+    "traits": [
+      "Fury",
+      "Powerful: 3",
+      "Punch",
+      "Weapon"
+    ],
+    "abilities": [
+      {
+        "id": "Hammer-Hand Pummel-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If you have removed a card this turn, add 1 Power token to your stage."
+      }
+    ],
+    "symbols": [
+      "air",
+      "all",
+      "evil"
+    ]
+  },
+  {
+    "id": "12521",
+    "name": "Kaiju Brawl",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "135",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 1,
+    "blockZone": "mid",
+    "speed": 5,
+    "damage": 5,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/135-preview.jpg?20240802",
+    "traits": [
+      "Fury"
+    ],
+    "abilities": [
+      {
+        "id": "Kaiju Brawl-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After this attack deals damage, ready 1 foundation that has not been readied this Combat Phase."
+      }
+    ],
+    "symbols": [
+      "earth",
+      "fire",
+      "water"
+    ]
+  },
+  {
+    "id": "12522",
+    "name": "Oxygen Destroyer",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "145",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 2,
+    "blockZone": "high",
+    "speed": 4,
+    "damage": 5,
+    "zone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/145-preview.jpg?20240802",
+    "traits": [
+      "Fury",
+      "Powerful: 3"
+    ],
+    "abilities": [
+      {
+        "id": "Oxygen Destroyer-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After you remove 1 or more counters from your character to pay a cost, add 1 Power token to your stage."
+      },
+      {
+        "id": "Oxygen Destroyer-effect-2",
+        "type": "Form",
+        "cost": 0,
+        "effect": "Form [Discard Pile]: Try to play this attack from your discard pile. Only playable if 2 or more rival cards have been destroyed this Combat Phase."
+      }
+    ],
+    "symbols": [
+      "death",
+      "life",
+      "water"
+    ]
+  },
+  {
+    "id": "12523",
+    "name": "Thermal Flame",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "154",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 1,
+    "blockZone": "low",
+    "speed": 5,
+    "damage": 4,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/154-preview.jpg?20240802",
+    "traits": [
+      "Echo",
+      "Frenzy",
+      "Ranged"
+    ],
+    "abilities": [
+      {
+        "id": "Thermal Flame-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "This attack gets -1 difficulty if a rival foundation was destroyed this turn."
+      },
+      {
+        "id": "Thermal Flame-effect-2",
+        "type": "Static",
+        "cost": 0,
+        "effect": "This attack cannot be partially blocked."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "death",
+      "life"
+    ]
+  },
+  {
+    "id": "12524",
+    "name": "Brace for Impact",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "162",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 2,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/162-preview.jpg?20240802",
+    "traits": [
+      "Deadlock Breaker: 2"
+    ],
+    "abilities": [
+      {
+        "id": "Brace for Impact-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "When you try to block with this card, return your rival's attack to its printed speed and zone."
+      }
+    ],
+    "symbols": [
+      "all",
+      "good",
+      "order"
+    ]
+  },
+  {
+    "id": "12525",
+    "name": "Brush Off",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "163",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 0,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/163-preview.jpg?20240802",
+    "traits": [
+      "When you completely block with this card, the blocked attack deals 1 damage during the Damage Step."
+    ],
+    "abilities": [
+      {
+        "id": "Brush Off-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "When you completely block with this card, the blocked attack deals 1 damage during the Damage Step."
+      }
+    ],
+    "symbols": [
+      "earth",
+      "good",
+      "order"
+    ]
+  },
+  {
+    "id": "12526",
+    "name": "Countermeasure",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "167",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 3,
+    "control": 5,
+    "block": 3,
+    "blockZone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/167-preview.jpg?20240802",
+    "traits": [
+      "Response Flip: After your rival plays a non-character ability that increases the damage of an attack, cancel it."
+    ],
+    "abilities": [
+      {
+        "id": "Countermeasure-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response Flip: After your rival plays a non-character ability that increases the damage of an attack, cancel it."
+      }
+    ],
+    "symbols": [
+      "air",
+      "good",
+      "order"
+    ]
+  },
+  {
+    "id": "12527",
+    "name": "Godzilla vs Biollante",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "173",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 3,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/173-preview.jpg?20240802",
+    "traits": [
+      "Enhance Commit: Clear 1 face down card from your card pool and draw 1 card."
+    ],
+    "abilities": [
+      {
+        "id": "Godzilla vs Biollante-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Commit: Clear 1 face down card from your card pool and draw 1 card."
+      },
+      {
+        "id": "Godzilla vs Biollante-effect-2",
+        "type": "Deadlock",
+        "cost": 0,
+        "effect": "Deadlock Enhance [Your attack]: Your rival adds the top card of their deck to their card pool."
+      }
+    ],
+    "symbols": [
+      "earth",
+      "life",
+      "water"
+    ]
+  },
+  {
+    "id": "12528",
+    "name": "Immense Showdown",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "178",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 2,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/178-preview.jpg?20240802",
+    "traits": [
+      "Enhance Flip: Add 2 cards from a player's discard pile to the bottom of their deck in any order."
+    ],
+    "abilities": [
+      {
+        "id": "Immense Showdown-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip: Add 2 cards from a player's discard pile to the bottom of their deck in any order."
+      },
+      {
+        "id": "Immense Showdown-effect-2",
+        "type": "Deadlock",
+        "cost": 0,
+        "effect": "Deadlock Form Sacrifice: Add 1 attack with printed difficulty 5 or greater from your discard pile to your hand."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "evil",
+      "good"
+    ]
+  },
+  {
+    "id": "12529",
+    "name": "Shin Godzilla Arrives",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "181",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 2,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/181-preview.jpg?20240802",
+    "traits": [
+      "Enhance Add this card to your momentum: If a rival foundation was destroyed this turn, gain 1 health and draw 1 card."
+    ],
+    "abilities": [
+      {
+        "id": "Shin Godzilla Arrives-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Add this card to your momentum: If a rival foundation was destroyed this turn, gain 1 health and draw 1 card."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "death",
+      "life"
+    ]
+  },
+  {
+    "id": "12530",
+    "name": "Plunging Talon",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "18",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 2,
+    "blockZone": "mid",
+    "speed": 3,
+    "damage": 4,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/018-preview.jpg?20240802",
+    "traits": [
+      "Slam"
+    ],
+    "abilities": [
+      {
+        "id": "Plunging Talon-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: Your next check to play a  attack gets +1."
+      }
+    ],
+    "symbols": [
+      "at_air"
+    ]
+  },
+  {
+    "id": "12531",
+    "name": "Crystal Formation",
+    "type": "Action",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "27",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 0,
+    "control": 5,
+    "block": 2,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/027-preview.jpg?20240802",
+    "traits": [
+      "Enhance: Your next check gets +2. Add 1 Power token to your stage."
+    ],
+    "abilities": [
+      {
+        "id": "Crystal Formation-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance: Your next check gets +2. Add 1 Power token to your stage."
+      },
+      {
+        "id": "Crystal Formation-effect-2",
+        "type": "Static",
+        "cost": 0,
+        "effect": "First"
+      },
+      {
+        "id": "Crystal Formation-effect-3",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance: Your rival's next check gets -2."
+      }
+    ],
+    "symbols": [
+      "at_chaos"
+    ]
+  },
+  {
+    "id": "12532",
+    "name": "Volatile Encounter",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "32",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 2,
+    "blockZone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/032-preview.jpg?20240802",
+    "traits": [
+      "Enhance Sacrifice, sacrifice 1 Power token: Add 1 card from your discard pile to your momentum."
+    ],
+    "abilities": [
+      {
+        "id": "Volatile Encounter-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Sacrifice, sacrifice 1 Power token: Add 1 card from your discard pile to your momentum."
+      },
+      {
+        "id": "Volatile Encounter-effect-2",
+        "type": "Deadlock",
+        "cost": 0,
+        "effect": "Deadlock Enhance [Your turn]: Add 1 Power token to your stage."
+      }
+    ],
+    "symbols": [
+      "at_chaos"
+    ]
+  },
+  {
+    "id": "12533",
+    "name": "Resilient Spirit",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "67",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 2,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/067-preview.jpg?20240802",
+    "traits": [
+      "Enhance Flip: If your rival has cycled this game, choose 1 card in your card pool. It does not count toward progressive difficulty this turn."
+    ],
+    "abilities": [
+      {
+        "id": "Resilient Spirit-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip: If your rival has cycled this game, choose 1 card in your card pool. It does not count toward progressive difficulty this turn."
+      }
+    ],
+    "symbols": [
+      "at_life"
+    ]
+  },
+  {
+    "id": "12534",
+    "name": "Beam Combo",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "69",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 1,
+    "blockZone": "low",
+    "speed": 5,
+    "damage": 4,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/069-preview.jpg?20240802",
+    "traits": [
+      "Breaker: 1",
+      "Ranged",
+      "Tech"
+    ],
+    "abilities": [
+      {
+        "id": "Beam Combo-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If an attack has been blocked this turn, this attack gets +3 damage."
+      }
+    ],
+    "symbols": [
+      "at_order"
+    ]
+  },
+  {
+    "id": "12535",
+    "name": "Acidic Sludge",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "106",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 2,
+    "blockZone": "high",
+    "speed": 4,
+    "damage": 4,
+    "zone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/106-preview.jpg?20240802",
+    "traits": [
+      "Deflect: 4",
+      "Slam"
+    ],
+    "abilities": [
+      {
+        "id": "Acidic Sludge-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: Your rival adds the top card of their deck to their card pool face down."
+      },
+      {
+        "id": "Acidic Sludge-effect-2",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz Spend 1 momentum: Add 2 cards from your discard pile to the top of your deck in any order. This attack gets +2 damage."
+      }
+    ],
+    "symbols": [
+      "death",
+      "earth",
+      "water"
+    ]
+  },
+  {
+    "id": "12536",
+    "name": "Blasting Off",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "112",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 3,
+    "blockZone": "mid",
+    "speed": 5,
+    "damage": 5,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/112-preview.jpg?20240802",
+    "traits": [
+      "Deadlock Stun: 3",
+      "EX: 2",
+      "Powerful: 2",
+      "Tech"
+    ],
+    "abilities": [
+      {
+        "id": "Blasting Off-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After you play a keyword ability, draw 1 card."
+      }
+    ],
+    "symbols": [
+      "earth",
+      "good",
+      "order"
+    ]
+  },
+  {
+    "id": "12537",
+    "name": "King Ghidorah Unleashed",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "136",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 1,
+    "blockZone": "high",
+    "speed": 4,
+    "damage": 4,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/136-preview.jpg?20240802",
+    "traits": [
+      "Fury",
+      "Ranged"
+    ],
+    "abilities": [
+      {
+        "id": "King Ghidorah Unleashed-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "If you have 10 or less health, this attack gets -1 difficulty."
+      },
+      {
+        "id": "King Ghidorah Unleashed-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After this card is removed to pay a cost, you may try to play it from your removed pile for the rest of this turn. If you do, remove this card when it leaves your card pool."
+      }
+    ],
+    "symbols": [
+      "all",
+      "evil",
+      "void"
+    ]
+  },
+  {
+    "id": "12538",
+    "name": "Might of the Cosmos",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "142",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 1,
+    "block": 1,
+    "blockZone": "mid",
+    "speed": 4,
+    "damage": 7,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/142-preview.jpg?20240802",
+    "traits": [
+      "Breaker: 1"
+    ],
+    "abilities": [
+      {
+        "id": "Might of the Cosmos-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After this attack is blocked, add it to your momentum."
+      },
+      {
+        "id": "Might of the Cosmos-effect-2",
+        "type": "Static",
+        "cost": 0,
+        "effect": "Deadlock"
+      },
+      {
+        "id": "Might of the Cosmos-effect-3",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: Add 2 Power tokens to your stage."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "evil",
+      "void"
+    ]
+  },
+  {
+    "id": "12539",
+    "name": "Cybertronic Weaponry",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "19",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 2,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/019-preview.jpg?20240802",
+    "traits": [
+      "Enhance Sacrifice, sacrifice 2 Power tokens: Clear 1 card from your card pool."
+    ],
+    "abilities": [
+      {
+        "id": "Cybertronic Weaponry-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Sacrifice, sacrifice 2 Power tokens: Clear 1 card from your card pool."
+      },
+      {
+        "id": "Cybertronic Weaponry-effect-2",
+        "type": "Deadlock",
+        "cost": 0,
+        "effect": "Deadlock Enhance [Your turn]: Add 1 Power token to your stage."
+      }
+    ],
+    "symbols": [
+      "at_air"
+    ]
+  },
+  {
+    "id": "12540",
+    "name": "Invade from Space",
+    "type": "Action",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "21",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 0,
+    "control": 5,
+    "block": 1,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/021-preview.jpg?20240802",
+    "traits": [
+      "Enhance Remove: Look at the top 3 cards of your deck and put them back in any order. Add 1 Power token to your stage."
+    ],
+    "abilities": [
+      {
+        "id": "Invade from Space-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Remove: Look at the top 3 cards of your deck and put them back in any order. Add 1 Power token to your stage."
+      }
+    ],
+    "symbols": [
+      "at_all"
+    ]
+  },
+  {
+    "id": "12541",
+    "name": "Otherworldy Power",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "23",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 1,
+    "blockZone": "high",
+    "speed": 3,
+    "damage": 5,
+    "zone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/023-preview.jpg?20240802",
+    "traits": [
+      "Fury"
+    ],
+    "abilities": [
+      {
+        "id": "Otherworldy Power-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz Discard 1 card: Draw 1 card. Look at the top card of your deck."
+      }
+    ],
+    "symbols": [
+      "at_all"
+    ]
+  },
+  {
+    "id": "12542",
+    "name": "Spiked Tail Whip",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "30",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 1,
+    "blockZone": "mid",
+    "speed": 5,
+    "damage": 5,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/030-preview.jpg?20240802",
+    "traits": [
+      "Blitz: If you have a Power token in your stage, add the top card of your deck to your momentum."
+    ],
+    "abilities": [
+      {
+        "id": "Spiked Tail Whip-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If you have a Power token in your stage, add the top card of your deck to your momentum."
+      }
+    ],
+    "symbols": [
+      "at_chaos"
+    ]
+  },
+  {
+    "id": "12543",
+    "name": "Collateral Destruction",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "31",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 2,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/031-preview.jpg?20240802",
+    "traits": [
+      "Enhance Flip: If your rival has cycled this game, your next check gets +3."
+    ],
+    "abilities": [
+      {
+        "id": "Collateral Destruction-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip: If your rival has cycled this game, your next check gets +3."
+      }
+    ],
+    "symbols": [
+      "at_chaos"
+    ]
+  },
+  {
+    "id": "12544",
+    "name": "Weaponized Wreckage",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "36",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 2,
+    "blockZone": "high",
+    "speed": 4,
+    "damage": 5,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/036-preview.jpg?20240802",
+    "traits": [
+      "Blitz: If you have a Power token in your stage, ruin 1."
+    ],
+    "abilities": [
+      {
+        "id": "Weaponized Wreckage-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If you have a Power token in your stage, ruin 1."
+      }
+    ],
+    "symbols": [
+      "at_death"
+    ]
+  },
+  {
+    "id": "12545",
+    "name": "Towering Stature",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "45",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 2,
+    "blockZone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/045-preview.jpg?20240802",
+    "traits": [
+      "Enhance Flip: If your rival has cycled this game, flip 2 rival foundations."
+    ],
+    "abilities": [
+      {
+        "id": "Towering Stature-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip: If your rival has cycled this game, flip 2 rival foundations."
+      }
+    ],
+    "symbols": [
+      "at_earth"
+    ]
+  },
+  {
+    "id": "12546",
+    "name": "Bloody Chainsaws",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "46",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 6,
+    "control": 3,
+    "block": 2,
+    "blockZone": "low",
+    "speed": 4,
+    "damage": 7,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/046-preview.jpg?20240802",
+    "traits": [
+      "Fury"
+    ],
+    "abilities": [
+      {
+        "id": "Bloody Chainsaws-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If you have a Power token in your stage, your rival's next check to play a card gets -3."
+      }
+    ],
+    "symbols": [
+      "at_evil"
+    ]
+  },
+  {
+    "id": "12547",
+    "name": "Mechanical Legion",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "48",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 6,
+    "control": 2,
+    "block": 2,
+    "blockZone": "high",
+    "speed": 5,
+    "damage": 0,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/048-preview.jpg?20240802",
+    "traits": [
+      "Echo",
+      "Tech"
+    ],
+    "abilities": [
+      {
+        "id": "Mechanical Legion-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "You can include up to 6 copies of this card in your deck."
+      },
+      {
+        "id": "Mechanical Legion-effect-2",
+        "type": "Static",
+        "cost": 0,
+        "effect": "This attack gets -1 difficulty for each time you have played a copy of \"Mechanical Legion\" this turn."
+      },
+      {
+        "id": "Mechanical Legion-effect-3",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: This attack gets +1 damage for each foundation in your rival's stage (max. +8)."
+      }
+    ],
+    "symbols": [
+      "at_evil"
+    ]
+  },
+  {
+    "id": "12548",
+    "name": "Spiteful Intentions",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "51",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 3,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/051-preview.jpg?20240802",
+    "traits": [
+      "Enhance Commit: This attack gets -2 speed. If it has the  symbol, it gets -3 speed instead."
+    ],
+    "abilities": [
+      {
+        "id": "Spiteful Intentions-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Commit: This attack gets -2 speed. If it has the  symbol, it gets -3 speed instead."
+      }
+    ],
+    "symbols": [
+      "at_evil"
+    ]
+  },
+  {
+    "id": "12549",
+    "name": "Savage Combatants",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "57",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 2,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/057-preview.jpg?20240802",
+    "traits": [
+      "Enhance Flip: If your rival has cycled this game, this attack gets +5 damage."
+    ],
+    "abilities": [
+      {
+        "id": "Savage Combatants-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip: If your rival has cycled this game, this attack gets +5 damage."
+      }
+    ],
+    "symbols": [
+      "at_fire"
+    ]
+  },
+  {
+    "id": "12550",
+    "name": "Standing Tall",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "62",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 2,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/062-preview.jpg?20240802",
+    "traits": [
+      "Enhance Sacrifice, sacrifice X Power tokens: Build 1 foundation from your discard pile with difficulty X."
+    ],
+    "abilities": [
+      {
+        "id": "Standing Tall-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Sacrifice, sacrifice X Power tokens: Build 1 foundation from your discard pile with difficulty X."
+      },
+      {
+        "id": "Standing Tall-effect-2",
+        "type": "Deadlock",
+        "cost": 0,
+        "effect": "Deadlock Enhance [Your turn]: Add 1 Power token to your stage."
+      }
+    ],
+    "symbols": [
+      "at_good"
+    ]
+  },
+  {
+    "id": "12551",
+    "name": "Threat Neutralized",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "63",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 2,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/063-preview.jpg?20240802",
+    "traits": [
+      "Tech",
+      "Unique"
+    ],
+    "abilities": [
+      {
+        "id": "Threat Neutralized-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "This card cannot be destroyed by rival effects."
+      },
+      {
+        "id": "Threat Neutralized-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response Commit: After 1 or more of your foundations is destroyed by a rival effect, build 1 foundation from your discard pile committed."
+      }
+    ],
+    "symbols": [
+      "at_good"
+    ]
+  },
+  {
+    "id": "12552",
+    "name": "Mechagodzilla Arrives",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "73",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 2,
+    "blockZone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/073-preview.jpg?20240802",
+    "traits": [
+      "Enhance Sacrifice, sacrifice 1 Power token: Commit 1 non-character card in your rival's stage."
+    ],
+    "abilities": [
+      {
+        "id": "Mechagodzilla Arrives-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Sacrifice, sacrifice 1 Power token: Commit 1 non-character card in your rival's stage."
+      },
+      {
+        "id": "Mechagodzilla Arrives-effect-2",
+        "type": "Deadlock",
+        "cost": 0,
+        "effect": "Deadlock Enhance [Your turn]: Add 1 Power token to your stage."
+      }
+    ],
+    "symbols": [
+      "at_order"
+    ]
+  },
+  {
+    "id": "12553",
+    "name": "Crashing Down",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "74",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 2,
+    "blockZone": "mid",
+    "speed": 4,
+    "damage": 6,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/074-preview.jpg?20240802",
+    "traits": [
+      "EX: 2",
+      "Slam"
+    ],
+    "abilities": [
+      {
+        "id": "Crashing Down-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz Flip 1 foundation: This attack gets +2 speed."
+      }
+    ],
+    "symbols": [
+      "at_void"
+    ]
+  },
+  {
+    "id": "12554",
+    "name": "Acidic Sap",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "81",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 1,
+    "blockZone": "mid",
+    "speed": 4,
+    "damage": 4,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/081-preview.jpg?20240802",
+    "traits": [
+      "Ranged"
+    ],
+    "abilities": [
+      {
+        "id": "Acidic Sap-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If you have a Power token in your stage, ready 1 foundation that hasn't been readied this Combat Phase."
+      }
+    ],
+    "symbols": [
+      "at_water"
+    ]
+  },
+  {
+    "id": "12555",
+    "name": "Absorbing Pollution",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "84",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 2,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/084-preview.jpg?20240802",
+    "traits": [
+      "Enhance Sacrifice, sacrifice 1 Power token: Ready up to 2 foundations with difficulty 2 or less."
+    ],
+    "abilities": [
+      {
+        "id": "Absorbing Pollution-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Sacrifice, sacrifice 1 Power token: Ready up to 2 foundations with difficulty 2 or less."
+      },
+      {
+        "id": "Absorbing Pollution-effect-2",
+        "type": "Deadlock",
+        "cost": 0,
+        "effect": "Deadlock Enhance [Your turn]: Add 1 Power token to your stage."
+      }
+    ],
+    "symbols": [
+      "at_water"
+    ]
+  },
+  {
+    "id": "12556",
+    "name": "Transforming Body",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "85",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 2,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/085-preview.jpg?20240802",
+    "traits": [
+      "Enhance Flip: If your rival has cycled this game, ready 2 foundations."
+    ],
+    "abilities": [
+      {
+        "id": "Transforming Body-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip: If your rival has cycled this game, ready 2 foundations."
+      }
+    ],
+    "symbols": [
+      "at_water"
+    ]
+  },
+  {
+    "id": "12557",
+    "name": "Emerge from the Depths",
+    "type": "Action",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "99",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 4,
+    "block": 2,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/099-preview.jpg?20240802",
+    "traits": [
+      "Form: Add 1 card from your discard pile to your hand."
+    ],
+    "abilities": [
+      {
+        "id": "Emerge from the Depths-effect-1",
+        "type": "Form",
+        "cost": 0,
+        "effect": "Form: Add 1 card from your discard pile to your hand."
+      }
+    ],
+    "symbols": [
+      "earth",
+      "life",
+      "water"
+    ]
+  },
+  {
+    "id": "12558",
+    "name": "Repair",
+    "type": "Action",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "101",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 6,
+    "control": 5,
+    "block": 2,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/101-preview.jpg?20240802",
+    "traits": [
+      "First Form Remove: Gain 6 health. Add 1 Power token to your stage."
+    ],
+    "abilities": [
+      {
+        "id": "Repair-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "First Form Remove: Gain 6 health. Add 1 Power token to your stage."
+      }
+    ],
+    "symbols": [
+      "good",
+      "life"
+    ]
+  },
+  {
+    "id": "12559",
+    "name": "Xilien Invasion",
+    "type": "Action",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "104",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 3,
+    "control": 5,
+    "block": 2,
+    "blockZone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/104-preview.jpg?20240802",
+    "traits": [
+      "Form Remove, remove 1 copy of \"Xilien Invasion\" from your hand: Name a card. Search your deck for up to 3 copies of the named card, reveal them, and add them to your hand."
+    ],
+    "abilities": [
+      {
+        "id": "Xilien Invasion-effect-1",
+        "type": "Form",
+        "cost": 0,
+        "effect": "Form Remove, remove 1 copy of \"Xilien Invasion\" from your hand: Name a card. Search your deck for up to 3 copies of the named card, reveal them, and add them to your hand."
+      }
+    ],
+    "symbols": [
+      "all",
+      "chaos",
+      "evil"
+    ]
+  },
+  {
+    "id": "12560",
+    "name": "Airborne Ambush",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "107",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 6,
+    "control": 1,
+    "block": 1,
+    "blockZone": "high",
+    "speed": 6,
+    "damage": 6,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/107-preview.jpg?20240802",
+    "traits": [
+      "Blitz: Ready your character."
+    ],
+    "abilities": [
+      {
+        "id": "Airborne Ambush-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: Ready your character."
+      }
+    ],
+    "symbols": [
+      "air",
+      "order",
+      "void"
+    ]
+  },
+  {
+    "id": "12561",
+    "name": "Anguirus Ball",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "109",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 8,
+    "control": 3,
+    "block": 2,
+    "blockZone": "high",
+    "speed": 5,
+    "damage": 7,
+    "zone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/109-preview.jpg?20240802",
+    "traits": [
+      "Breaker: 1",
+      "EX: 3",
+      "Fury",
+      "Slam"
+    ],
+    "abilities": [
+      {
+        "id": "Anguirus Ball-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "This attack gets -1 difficulty for each Power token in your stage (max. -4)."
+      },
+      {
+        "id": "Anguirus Ball-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After this attack deals damage, draw 1 card."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "earth",
+      "fire"
+    ]
+  },
+  {
+    "id": "12562",
+    "name": "Brutal Bite",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "113",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 2,
+    "block": 1,
+    "blockZone": "low",
+    "speed": 5,
+    "damage": 6,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/113-preview.jpg?20240802",
+    "traits": [
+      "Fury"
+    ],
+    "abilities": [
+      {
+        "id": "Brutal Bite-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz Commit up to 3 Power tokens: Add 1 Power token to your stage for each Power token committed this way."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "earth",
+      "fire"
+    ]
+  },
+  {
+    "id": "12563",
+    "name": "Crushing Impact",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "118",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 1,
+    "blockZone": "low",
+    "speed": 4,
+    "damage": 6,
+    "zone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/118-preview.jpg?20240802",
+    "traits": [
+      "Slam"
+    ],
+    "abilities": [
+      {
+        "id": "Crushing Impact-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: This attack gets +1 speed for each Power token in your stage."
+      },
+      {
+        "id": "Crushing Impact-effect-2",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If this is the second attack or greater played this turn, ready 1 foundation."
+      }
+    ],
+    "symbols": [
+      "earth",
+      "fire",
+      "water"
+    ]
+  },
+  {
+    "id": "12564",
+    "name": "Deep-Sea Shred",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "119",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 2,
+    "blockZone": "high",
+    "speed": 4,
+    "damage": 7,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/119-preview.jpg?20240802",
+    "traits": [
+      "Response: After this attack is blocked, add 1 Power token to your stage and gain 1 health."
+    ],
+    "abilities": [
+      {
+        "id": "Deep-Sea Shred-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After this attack is blocked, add 1 Power token to your stage and gain 1 health."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "death",
+      "life"
+    ]
+  },
+  {
+    "id": "12565",
+    "name": "Focused Prism Beams",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "122",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 2,
+    "blockZone": "low",
+    "speed": 3,
+    "damage": 5,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/122-preview.jpg?20240802",
+    "traits": [
+      "Deadlock Powerful: 5",
+      "Ranged"
+    ],
+    "abilities": [
+      {
+        "id": "Focused Prism Beams-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: This attack gets +3 speed. Only playable if your rival has 4 or more committed foundations."
+      },
+      {
+        "id": "Focused Prism Beams-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After this attack resolves, if it received a speed and damage bonus, commit and freeze 1 rival non-character card."
+      }
+    ],
+    "symbols": [
+      "air",
+      "order",
+      "void"
+    ]
+  },
+  {
+    "id": "12566",
+    "name": "Golden Destruction",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "127",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 2,
+    "blockZone": "low",
+    "speed": 4,
+    "damage": 5,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/127-preview.jpg?20240802",
+    "traits": [
+      "Echo",
+      "Ranged"
+    ],
+    "abilities": [
+      {
+        "id": "Golden Destruction-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If you have 8 or more cards in your removed pile, this attack gets +2 speed."
+      },
+      {
+        "id": "Golden Destruction-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After you remove 1 or more cards from your hand, draw 1 card."
+      }
+    ],
+    "symbols": [
+      "all",
+      "death",
+      "evil"
+    ]
+  },
+  {
+    "id": "12567",
+    "name": "Growing Grasp",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "129",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 2,
+    "blockZone": "mid",
+    "speed": 3,
+    "damage": 4,
+    "zone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/129-preview.jpg?20240802",
+    "traits": [
+      "EX: 3",
+      "Throw"
+    ],
+    "abilities": [
+      {
+        "id": "Growing Grasp-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "Face down cards do not count toward progressive difficulty to play this card."
+      },
+      {
+        "id": "Growing Grasp-effect-2",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: This attack gets +X damage. X equals the number of cards in all card pools."
+      }
+    ],
+    "symbols": [
+      "earth",
+      "life",
+      "water"
+    ]
+  },
+  {
+    "id": "12568",
+    "name": "Hedrium Ray",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "131",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 2,
+    "block": 1,
+    "blockZone": "mid",
+    "speed": 4,
+    "damage": 7,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/131-preview.jpg?20240802",
+    "traits": [
+      "Deflect: 2",
+      "Ranged"
+    ],
+    "abilities": [
+      {
+        "id": "Hedrium Ray-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz Flip 1 foundation: This attack can be blocked only by cards with a printed block modifier of 3 or greater."
+      }
+    ],
+    "symbols": [
+      "death",
+      "earth",
+      "water"
+    ]
+  },
+  {
+    "id": "12569",
+    "name": "Malicious Assault",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "138",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 7,
+    "control": 4,
+    "block": 2,
+    "blockZone": "low",
+    "speed": 6,
+    "damage": 6,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/138-preview.jpg?20240802",
+    "traits": [
+      "Fury",
+      "Ranged"
+    ],
+    "abilities": [
+      {
+        "id": "Malicious Assault-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz Remove 1 card from your discard pile: Remove up to 2 cards from your rival's discard pile."
+      },
+      {
+        "id": "Malicious Assault-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After this attack deals damage, your rival removes 1 card from their hand."
+      }
+    ],
+    "symbols": [
+      "all",
+      "evil",
+      "void"
+    ]
+  },
+  {
+    "id": "12570",
+    "name": "Mecha Bombardment",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "139",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 1,
+    "blockZone": "high",
+    "speed": 3,
+    "damage": 5,
+    "zone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/139-preview.jpg?20240802",
+    "traits": [
+      "Ranged",
+      "Tech"
+    ],
+    "abilities": [
+      {
+        "id": "Mecha Bombardment-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If you have more cards in your removed pile than your rival, this attack gains Stun: 2."
+      },
+      {
+        "id": "Mecha Bombardment-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After this attack resolves, remove it. Only playable if you have fewer foundations than your rival."
+      }
+    ],
+    "symbols": [
+      "fire",
+      "order",
+      "void"
+    ]
+  },
+  {
+    "id": "12571",
+    "name": "Monster vs Machine",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "143",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 3,
+    "control": 3,
+    "block": 1,
+    "blockZone": "mid",
+    "speed": 3,
+    "damage": 3,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/143-preview.jpg?20240802",
+    "traits": [
+      "Breaker: 2",
+      "Powerful: 2",
+      "Ranged",
+      "Tech"
+    ],
+    "abilities": [
+      {
+        "id": "Monster vs Machine-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: Commit 1 rival asset or foundation. If your rival has 10 or more foundations, freeze it."
+      },
+      {
+        "id": "Monster vs Machine-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After this attack deals damage, add 1 Power token to your stage."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "life",
+      "order"
+    ]
+  },
+  {
+    "id": "12572",
+    "name": "Plummeting Talon Strike",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "147",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 3,
+    "blockZone": "mid",
+    "speed": 4,
+    "damage": 4,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/147-preview.jpg?20240802",
+    "traits": [
+      "EX: 3"
+    ],
+    "abilities": [
+      {
+        "id": "Plummeting Talon Strike-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If you have 0 momentum, this attack gets +1 speed and +1 damage."
+      },
+      {
+        "id": "Plummeting Talon Strike-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After this attack deals damage, add 1 Power token to your stage."
+      }
+    ],
+    "symbols": [
+      "air",
+      "fire",
+      "void"
+    ]
+  },
+  {
+    "id": "12573",
+    "name": "Rapid-Fire Prism Beams",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "149",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 3,
+    "control": 3,
+    "block": 1,
+    "blockZone": "low",
+    "speed": 3,
+    "damage": 3,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/149-preview.jpg?20240802",
+    "traits": [
+      "Ranged"
+    ],
+    "abilities": [
+      {
+        "id": "Rapid-Fire Prism Beams-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: If your character is committed, add 1 Power token to your stage."
+      },
+      {
+        "id": "Rapid-Fire Prism Beams-effect-2",
+        "type": "Static",
+        "cost": 0,
+        "effect": "Deadlock"
+      },
+      {
+        "id": "Rapid-Fire Prism Beams-effect-3",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: Commit and freeze 2 rival foundations."
+      }
+    ],
+    "symbols": [
+      "air",
+      "order",
+      "void"
+    ]
+  },
+  {
+    "id": "12574",
+    "name": "Silk Rain",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "152",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 2,
+    "blockZone": "mid",
+    "speed": 3,
+    "damage": 4,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/152-preview.jpg?20240802",
+    "traits": [
+      "Ranged"
+    ],
+    "abilities": [
+      {
+        "id": "Silk Rain-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After this attack deals damage, build it face down committed."
+      },
+      {
+        "id": "Silk Rain-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After this attack is blocked, add 1 Power token to your stage."
+      }
+    ],
+    "symbols": [
+      "air",
+      "good",
+      "order"
+    ]
+  },
+  {
+    "id": "12575",
+    "name": "Winged Death",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "156",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 2,
+    "blockZone": "mid",
+    "speed": 0,
+    "damage": 6,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/156-preview.jpg?20240802",
+    "traits": [
+      "Breaker: 2"
+    ],
+    "abilities": [
+      {
+        "id": "Winged Death-effect-1",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz Mill 2: Remove 1 card from your discard pile. This attack gets +X speed. X equals the printed difficulty of the removed card."
+      }
+    ],
+    "symbols": [
+      "air",
+      "all",
+      "void"
+    ]
+  },
+  {
+    "id": "12576",
+    "name": "Artificial Power",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "158",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 3,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/158-preview.jpg?20240802",
+    "traits": [
+      "Tech"
+    ],
+    "abilities": [
+      {
+        "id": "Artificial Power-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip: Your rival sacrifices 1 Power token. Your attack gets +2 damage."
+      }
+    ],
+    "symbols": [
+      "all",
+      "evil",
+      "order"
+    ]
+  },
+  {
+    "id": "12577",
+    "name": "Battra Arrives",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "159",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 3,
+    "control": 5,
+    "block": 3,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/159-preview.jpg?20240802",
+    "traits": [
+      "Response Commit: After your rival plays an ability on a foundation, cancel that ability and seal that foundation."
+    ],
+    "abilities": [
+      {
+        "id": "Battra Arrives-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response Commit: After your rival plays an ability on a foundation, cancel that ability and seal that foundation."
+      }
+    ],
+    "symbols": [
+      "air",
+      "order",
+      "void"
+    ]
+  },
+  {
+    "id": "12578",
+    "name": "Can't Escape Me",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "165",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 3,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/165-preview.jpg?20240802",
+    "traits": [
+      "Response Sacrifice: After your rival plays an ability on a non-character card that adds any number of cards to their hand, cancel it."
+    ],
+    "abilities": [
+      {
+        "id": "Can't Escape Me-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response Sacrifice: After your rival plays an ability on a non-character card that adds any number of cards to their hand, cancel it."
+      },
+      {
+        "id": "Can't Escape Me-effect-2",
+        "type": "Deadlock",
+        "cost": 0,
+        "effect": "Deadlock Enhance Commit: Your attack gets +1 speed for each committed rival foundation."
+      }
+    ],
+    "symbols": [
+      "air",
+      "order",
+      "void"
+    ]
+  },
+  {
+    "id": "12579",
+    "name": "Dangerous Rival",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "168",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 3,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/168-preview.jpg?20240802",
+    "traits": [
+      "Enhance Flip, sacrifice 1 Power token: Add the top card of your deck to your momentum."
+    ],
+    "abilities": [
+      {
+        "id": "Dangerous Rival-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip, sacrifice 1 Power token: Add the top card of your deck to your momentum."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "evil",
+      "void"
+    ]
+  },
+  {
+    "id": "12580",
+    "name": "Deft Approach",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "169",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 2,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/169-preview.jpg?20240802",
+    "traits": [
+      "Enhance Commit: This attack gets +2 speed and -2 damage."
+    ],
+    "abilities": [
+      {
+        "id": "Deft Approach-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Commit: This attack gets +2 speed and -2 damage."
+      }
+    ],
+    "symbols": [
+      "air",
+      "fire",
+      "void"
+    ]
+  },
+  {
+    "id": "12581",
+    "name": "Divine Defender",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "170",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 3,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/170-preview.jpg?20240802",
+    "traits": [
+      "Enhance Flip: If this is your rival's third attack or greater this Combat Phase, add 1 card from your card pool to your hand."
+    ],
+    "abilities": [
+      {
+        "id": "Divine Defender-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip: If this is your rival's third attack or greater this Combat Phase, add 1 card from your card pool to your hand."
+      }
+    ],
+    "symbols": [
+      "air",
+      "good",
+      "order"
+    ]
+  },
+  {
+    "id": "12582",
+    "name": "Godzilla vs Gigan",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "174",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 2,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/174-preview.jpg?20240802",
+    "traits": [
+      "Enhance [Tenacious]: Add this card to your hand or the top of your deck."
+    ],
+    "abilities": [
+      {
+        "id": "Godzilla vs Gigan-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance [Tenacious]: Add this card to your hand or the top of your deck."
+      },
+      {
+        "id": "Godzilla vs Gigan-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After this card is removed, add 1 Power token to your stage."
+      }
+    ],
+    "symbols": [
+      "air",
+      "all",
+      "evil"
+    ]
+  },
+  {
+    "id": "12583",
+    "name": "Godzilla vs SpaceGodzilla",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "176",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 3,
+    "control": 5,
+    "block": 3,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/176-preview.jpg?20240802",
+    "traits": [
+      "Enhance Commit [Rival's turn]: Your rival's next check gets -2. Failing that check does not end the Combat Phase."
+    ],
+    "abilities": [
+      {
+        "id": "Godzilla vs SpaceGodzilla-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Commit [Rival's turn]: Your rival's next check gets -2. Failing that check does not end the Combat Phase."
+      },
+      {
+        "id": "Godzilla vs SpaceGodzilla-effect-2",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Commit [Your turn]: Your next check gets +2."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "evil",
+      "void"
+    ]
+  },
+  {
+    "id": "12584",
+    "name": "Twisted Reflection",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "183",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 3,
+    "blockZone": "low",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/183-preview.jpg?20240802",
+    "traits": [
+      "Enhance Commit: Your rival's next check gets -1. If your rival passes the check, add 1 Power token to your stage. Failing that check does not end the Combat Phase."
+    ],
+    "abilities": [
+      {
+        "id": "Twisted Reflection-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Commit: Your rival's next check gets -1. If your rival passes the check, add 1 Power token to your stage. Failing that check does not end the Combat Phase."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "evil",
+      "void"
+    ]
+  },
+  {
+    "id": "12585",
+    "name": "Adapting Tactics",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "24",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 1,
+    "control": 5,
+    "block": 2,
+    "blockZone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/024-preview.jpg?20240802",
+    "traits": [
+      "Enhance Flip: If your rival has cycled this game, draw 2 cards."
+    ],
+    "abilities": [
+      {
+        "id": "Adapting Tactics-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip: If your rival has cycled this game, draw 2 cards."
+      }
+    ],
+    "symbols": [
+      "at_all"
+    ]
+  },
+  {
+    "id": "12586",
+    "name": "Need for Destruction",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "50",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 3,
+    "blockZone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/050-preview.jpg?20240802",
+    "traits": [
+      "Enhance: If you have removed a card to pay a cost this Enhance Step, your attack gets +1 speed."
+    ],
+    "abilities": [
+      {
+        "id": "Need for Destruction-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance: If you have removed a card to pay a cost this Enhance Step, your attack gets +1 speed."
+      }
+    ],
+    "symbols": [
+      "at_evil"
+    ]
+  },
+  {
+    "id": "12587",
+    "name": "Rampant Growth",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "66",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 2,
+    "blockZone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/066-preview.jpg?20240802",
+    "traits": [
+      "Enhance Sacrifice, sacrifice 2 Power tokens: The next card you play this turn ignores progressive difficulty."
+    ],
+    "abilities": [
+      {
+        "id": "Rampant Growth-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Sacrifice, sacrifice 2 Power tokens: The next card you play this turn ignores progressive difficulty."
+      },
+      {
+        "id": "Rampant Growth-effect-2",
+        "type": "Deadlock",
+        "cost": 0,
+        "effect": "Deadlock Enhance [Your turn]: Add 1 Power token to your stage."
+      }
+    ],
+    "symbols": [
+      "at_life"
+    ]
+  },
+  {
+    "id": "12588",
+    "name": "Corrosive Body",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "117",
+    "rarity": "uncommon",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 5,
+    "control": 3,
+    "block": 3,
+    "blockZone": "mid",
+    "speed": 6,
+    "damage": 4,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/117-preview.jpg?20240802",
+    "traits": [
+      "Deflect: 4"
+    ],
+    "abilities": [
+      {
+        "id": "Corrosive Body-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After this attack deals damage, add 1 Power token to your stage."
+      }
+    ],
+    "symbols": [
+      "death",
+      "earth",
+      "water"
+    ]
+  },
+  {
+    "id": "12589",
+    "name": "Frenzied Dive",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "123",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 2,
+    "blockZone": "mid",
+    "speed": 2,
+    "damage": 5,
+    "zone": "high",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/123-preview.jpg?20240802",
+    "traits": [
+      "EX: 2",
+      "Fury",
+      "Powerful: 2"
+    ],
+    "abilities": [
+      {
+        "id": "Frenzied Dive-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "While this card is in your cardpool, your attacks get +1 speed and you may sacrifice Power tokens as though you were spending momentum to pay for EX abilities."
+      },
+      {
+        "id": "Frenzied Dive-effect-2",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: Commit and seal 1 rival asset or foundation."
+      }
+    ],
+    "symbols": [
+      "air",
+      "fire",
+      "void"
+    ]
+  },
+  {
+    "id": "12590",
+    "name": "Gravity-Beam Volley",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "128",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 1,
+    "block": 3,
+    "blockZone": "mid",
+    "speed": 3,
+    "damage": 3,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/128-preview.jpg?20240802",
+    "traits": [
+      "Ranged"
+    ],
+    "abilities": [
+      {
+        "id": "Gravity-Beam Volley-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "You cannot play this card if there is a copy of \"Gravity-Beam Volley\" in your card pool."
+      },
+      {
+        "id": "Gravity-Beam Volley-effect-2",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response [Card Pool]: After you remove 1 or more cards to pay a cost, add this card to your hand."
+      }
+    ],
+    "symbols": [
+      "all",
+      "death",
+      "evil"
+    ]
+  },
+  {
+    "id": "12591",
+    "name": "Plant Tendrils",
+    "type": "Attack",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "146",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 4,
+    "control": 3,
+    "block": 1,
+    "blockZone": "low",
+    "speed": 5,
+    "damage": 4,
+    "zone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/146-preview.jpg?20240802",
+    "traits": [
+      "Breaker: 1"
+    ],
+    "abilities": [
+      {
+        "id": "Plant Tendrils-effect-1",
+        "type": "Response",
+        "cost": 0,
+        "effect": "Response: After this attack resolves, flip it."
+      },
+      {
+        "id": "Plant Tendrils-effect-2",
+        "type": "Static",
+        "cost": 0,
+        "effect": "Deadlock"
+      },
+      {
+        "id": "Plant Tendrils-effect-3",
+        "type": "Blitz",
+        "cost": 0,
+        "effect": "Blitz: Ready 2 foundations."
+      }
+    ],
+    "symbols": [
+      "earth",
+      "life",
+      "water"
+    ]
+  },
+  {
+    "id": "12592",
+    "name": "Drawing Power",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "171",
+    "rarity": "common",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 2,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/171-preview.jpg?20240802",
+    "traits": [
+      "Enhance Flip: Draw 1 card. You may sacrifice 2 Power tokens. If you do, draw 2 cards instead."
+    ],
+    "abilities": [
+      {
+        "id": "Drawing Power-effect-1",
+        "type": "Enhance",
+        "cost": 0,
+        "effect": "Enhance Flip: Draw 1 card. You may sacrifice 2 Power tokens. If you do, draw 2 cards instead."
+      }
+    ],
+    "symbols": [
+      "chaos",
+      "death",
+      "life"
+    ]
+  },
+  {
+    "id": "12593",
+    "name": "Xilien Agent",
+    "type": "Foundation",
+    "set": "Set 71 - Godzilla: Reign of Kaiju",
+    "setName": "Godzilla: Reign of Kaiju",
+    "setNumber": "71",
+    "cardNumber": "186",
+    "rarity": "rare",
+    "formats": [
+      "Legacy",
+      "Rochester"
+    ],
+    "difficulty": 2,
+    "control": 5,
+    "block": 4,
+    "blockZone": "mid",
+    "imageUrl": "https://uvsultra.online/images/extensions/gdz01/186-preview.jpg?20240802",
+    "traits": [
+      "If your rival is in Deadlock, your attacks get +1 speed and +1 damage."
+    ],
+    "abilities": [
+      {
+        "id": "Xilien Agent-effect-1",
+        "type": "Static",
+        "cost": 0,
+        "effect": "If your rival is in Deadlock, your attacks get +1 speed and +1 damage."
+      },
+      {
+        "id": "Xilien Agent-effect-2",
+        "type": "Form",
+        "cost": 0,
+        "effect": "Form Remove, remove 1 copy of \"Xilien Agent\" from your stage: Search your deck for 1 card and add it to your hand."
+      }
+    ],
+    "symbols": [
+      "all",
+      "chaos",
+      "evil"
+    ]
+  }
+]

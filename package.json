@@ -1,0 +1,33 @@
+{
+  "name": "uvsbuild",
+  "version": "1.0.0",
+  "description": "UVSBuild - The ultimate UniVersus deck building platform for creating and sharing competitive decks.",
+  "main": "src/index.tsx",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "puppeteer": "^24.37.5",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "react-router-dom": "^6.3.0",
+    "typescript": "^4.4.4"
+  },
+  "devDependencies": {
+    "@types/react": "^17.0.2",
+    "@types/react-dom": "^17.0.2",
+    "@vitejs/plugin-react": "^1.3.2",
+    "vite": "^2.9.18"
+  },
+  "keywords": [
+    "univers",
+    "deck builder",
+    "card database",
+    "tcg",
+    "trading card game"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}

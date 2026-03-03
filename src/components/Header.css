@@ -1,0 +1,112 @@
+.uvs-header {
+  background: #232323;
+  color: #fff;
+  padding: 0.5rem 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.uvs-header-content {
+  max-width: 100vw;
+  display: flex;
+  align-items: center;
+  padding: 0 2rem;
+  gap: 1.5rem;
+}
+.uvs-logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-right: 2rem;
+  letter-spacing: 0.5px;
+}
+.uvs-logo-main {
+  color: #fff;
+  text-decoration: none;
+  font-size: inherit;
+  font-weight: inherit;
+}
+.uvs-logo-main:hover {
+  opacity: 0.85;
+}
+.uvs-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex: 1;
+}
+.uvs-nav-link, .uvs-nav a {
+  color: #ccc;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.2s;
+  opacity: 0.95;
+}
+.uvs-nav-link.active, .uvs-nav a.active {
+  color: #fff;
+  border-bottom: 2px solid #fff;
+}
+.uvs-nav-link.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+.uvs-nav-dropdown {
+  position: relative;
+}
+.uvs-current-deck-name {
+  font-size: 0.95em;
+  opacity: 0.7;
+  margin-left: 2px;
+}
+.uvs-header-right {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  margin-left: auto;
+}
+.uvs-lang {
+  font-size: 1rem;
+  opacity: 0.7;
+  margin-right: 0.5rem;
+}
+.uvs-user {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(255,255,255,0.08);
+  border-radius: 6px;
+  padding: 0.2rem 0.7rem 0.2rem 0.4rem;
+}
+.uvs-user-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #444;
+  background: #eee;
+}
+.uvs-username {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #fff;
+  opacity: 0.95;
+}
+.uvs-user-dropdown {
+  font-size: 1.1rem;
+  margin-left: 2px;
+  opacity: 0.7;
+}
+@media (max-width: 900px) {
+  .uvs-header-content {
+    flex-wrap: wrap;
+    padding: 0 1rem;
+  }
+  .uvs-nav {
+    gap: 0.7rem;
+  }
+  .uvs-logo {
+    font-size: 1.1rem;
+    margin-right: 1rem;
+  }
+}
